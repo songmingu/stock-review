@@ -3471,7 +3471,7 @@ h2 {
   "use strict";
 
   const $ = (selector, root = document) => root.querySelector(selector);
-  const $ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+  const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
   const CACHE_KEY = "ashare_reports_cache_v1";
   const LIMITUP_CACHE_KEY = "ashare_limitup_cache_v1";
   const state = {
@@ -3495,7 +3495,7 @@ h2 {
     appView: $("#appView"),
     briefView: $("#briefView"),
     limitupView: $("#limitupView"),
-    viewTabs: $(".view-tab"),
+    viewTabs: $$(".view-tab"),
     limitupCountBadge: $("#limitupCountBadge"),
     limitupDate: $("#limitupDate"),
     limitupBadge: $("#limitupBadge"),
@@ -3560,7 +3560,7 @@ h2 {
     klineChart: $("#klineChart"),
     klineLoading: $("#klineLoading"),
     klineUpdated: $("#klineUpdated"),
-    klinePeriods: $(".kline-period"),
+    klinePeriods: $$(".kline-period"),
     toast: $("#toast")
   };
 
