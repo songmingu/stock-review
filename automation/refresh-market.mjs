@@ -98,7 +98,8 @@ async function resolveBoard(name) {
   try {
     const j = await fetchJson(url);
     const rows = (j?.QuotationCodeTable?.Data || []).filter(x => x.Classify === "BK");
-    return rows.find(x => x.Name === name) || rows.find(x => String(x.Name).startsWith(String(name)) || String(name).startsWith(String(x.Name))) || rows[0] || null;
+    const best = rows.find(x => x.Name === name) || rows.find(x => String(x.Name).startsWith(String(name)) || String(name).startsWith(String(x.Name))) || rows[0] || null;
+    return best ? { f12: String(best.Code), f14: String(best.Name), f3: 0, f6: 0 } : null;
   } catch { return null; }
 }
 async function fetchBoardRows(fsValue) {
