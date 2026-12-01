@@ -89,6 +89,15 @@ async function fetchTurnover(indices, date) {
   const avg20 = previous.length ? previous.reduce((a,b)=>a+b,0)/previous.length : current;
   return { current, avg20, ratio: avg20 ? round(current/avg20,2) : 1 };
 }
+async function resolveBoard(name) {
+  const query = encodeURIComponent(String(name));
+  const url = `https://searchapi.eastmoney.com/api/suggest/get?input=${query}&type=14&token=D43BF722C8E33BDC906FB84D85E326E8&count=20`;
+  try {
+    const j = await fetchJson(url);
+    const rows = (j?.QuotationCodeTable?.Data || []).filter(x => x.Classify === "BK");
+    return rows.find(x => x.Name === name) || rows.find(x => String(x.Name).startsWith(String(name)) || String(name).startsWith(String(x.Name))) || rows[0] || null;
+  } catch { return null; }
+}
 async function fetchBoardRows(fsValue) {
   const url = `https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&fltt=2&invt=2&fid=f3&fs=${encodeURIComponent(fsValue)}&fields=f12,f14,f3,f6`;
   try { const j = await fetchJson(url); return Array.isArray(j?.data?.diff) ? j.data.diff : []; } catch { return []; }
@@ -146,15 +155,21 @@ function patchIndex(envelope){const html=fs.readFileSync(INDEX_FILE,"utf8");cons
   const allCodes=[...new Set(pool.map(x=>String(x.c)))];
   const financialMap=await fetchFinancials(allCodes);
   const excluded=[];const retained=[];for(const x of pool){const check=financialCheck(String(x.c),String(x.n),financialMap);if(check.ok)retained.push(x);else excluded.push({code:String(x.c),name:String(x.n),boardCount:Number(x.lbc)||1,boardCountText:boardText(x.lbc),industry:String(x.hybk||""),reason:check.reason,reportType:"",netProfit:null,netProfitYoY:null,roe:null})}
+  const previousMap=fs.existsSync(MAP_FILE)?JSON.parse(fs.readFileSync(MAP_FILE,"utf8")):null;
   const industryRows=await fetchBoardRows("m:90+t:2");const conceptRows=await fetchBoardRows("m:90+t:3");
   const industryFor=(name)=>industryRows.find(r=>String(r.f14)===String(name))||industryRows.find(r=>String(r.f14).startsWith(String(name))||String(name).startsWith(String(r.f14)));
   const groupMap=new Map();for(const x of retained){const name=String(x.hybk||"未分类");if(!groupMap.has(name))groupMap.set(name,[]);groupMap.get(name).push(x)}const groups=[...groupMap.entries()].map(([name,rows])=>({name,count:rows.length,chain:rows.filter(x=>Number(x.lbc)>=2).length,amount:rows.reduce((s,x)=>s+Number(x.amount||0),0)})).sort((a,b)=>b.count-a.count||b.chain-a.chain||b.amount-a.amount);
-  const hotBoards=groups.slice(0,8).map(g=>({...g,row:industryFor(g.name)})).filter(g=>g.row);const pseudo=/昨日|最近|东方财富|热股|融资|沪股通|深股通|机构|基金|QFII|社保|预盈|预亏|破净|低价|百元|微盘|小盘|中盘|大盘|MSCI|富时|标准普尔|转债|AH|AB|B股|高送转|次新|题材股|央企|国企|中字头/;const hotConcepts=conceptRows.filter(r=>!isStName(r.f14)&&!pseudo.test(String(r.f14))&&Number(r.f3)>0).slice(0,5).map(r=>({name:String(r.f14),row:r,count:0,chain:0,amount:Number(r.f6)||0}));
+  console.log(`board rows industry=${industryRows.length} concept=${conceptRows.length} groups=${groups.length}`);
+  const hotBoards=[];for(const g of groups.slice(0,8)){let row=industryFor(g.name);if(!row)row=await resolveBoard(g.name);if(row)hotBoards.push({...g,row});}
+  const pseudo=/昨日|最近|东方财富|热股|融资|沪股通|深股通|机构|基金|QFII|社保|预盈|预亏|破净|低价|百元|微盘|小盘|中盘|大盘|MSCI|富时|标准普尔|转债|AH|AB|B股|高送转|次新|题材股|央企|国企|中字头/;
+  let hotConcepts=conceptRows.filter(r=>!isStName(r.f14)&&!pseudo.test(String(r.f14))&&Number(r.f3)>0).slice(0,5).map(r=>({name:String(r.f14),row:r,count:0,chain:0,amount:Number(r.f6)||0}));
+  if(!hotConcepts.length&&previousMap?.dashboard?.concepts?.length){hotConcepts=previousMap.dashboard.concepts.slice(0,5).map(x=>({name:String(x.name),row:{f12:String(x.code),f14:String(x.name),f3:Number(x.change)||0,f6:Number(x.amount)||0},count:Number(x.limitUps)||0,chain:Number(x.chain)||0,amount:Number(x.amount)||0}));}
+  console.log(`hot boards=${hotBoards.length} hot concepts=${hotConcepts.length}`);
   const sectorDefs=[...hotBoards.map(g=>({type:"industry",name:g.name,code:g.row.f12,change:Number(g.row.f3)||0,limitUps:g.count,chain:g.chain})),...hotConcepts.map(g=>({type:"concept",name:g.name,code:g.row.f12,change:Number(g.row.f3)||0,limitUps:0,chain:0}))];
-  const constituentsByCode=new Map();for(const s of sectorDefs){try{constituentsByCode.set(String(s.code),await fetchConstituents(String(s.code)))}catch{constituentsByCode.set(String(s.code),[])}}
+  const constituentsByCode=new Map();for(const s of sectorDefs){let rows=[];try{rows=await fetchConstituents(String(s.code))}catch{rows=[]}constituentsByCode.set(String(s.code),rows);console.log(`constituents ${s.type} ${s.name}=${rows.length}`);}
   const allSectorCodes=[...new Set([...constituentsByCode.values()].flat().filter(r=>!isExcludedCode(r.f12)&&!isStName(r.f14)).map(r=>String(r.f12)))];const sectorFinancial=await fetchFinancials(allSectorCodes);
   await mapLimit(allSectorCodes,8,async code=>{try{await fetchKline(code)}catch{}});
-  const sectors=await Promise.all(sectorDefs.map(async s=>{const rows=(constituentsByCode.get(String(s.code))||[]).map(r=>({code:String(r.f12),name:String(r.f14),change:Number(r.f3)||0,amount:Number(r.f6)||0}));const stats=await breakoutStats(rows,sectorFinancial);return{...s,valid:rows.filter(r=>financialCheck(r.code,r.name,sectorFinancial).ok).length,total:rows.length,breakoutStats:stats}}));
+  const sectors=await Promise.all(sectorDefs.map(async s=>{let rawRows=constituentsByCode.get(String(s.code))||[];let rows=rawRows.map(r=>({code:String(r.f12),name:String(r.f14),change:Number(r.f3)||0,amount:Number(r.f6)||0}));if(!rows.length&&s.type==="industry"){rows=retained.filter(x=>String(x.hybk||"")===s.name).map(x=>({code:String(x.c),name:String(x.n),change:Number(x.zdp)||0,amount:Number(x.amount)||0}));rawRows=rows;}const stats=await breakoutStats(rows,sectorFinancial);return{...s,valid:rows.filter(r=>financialCheck(r.code,r.name,sectorFinancial).ok).length,total:rows.length,breakoutStats:stats}}));
   const byCode=new Map();for(const s of sectors)for(const m of s.breakoutStats.stockMoves)byCode.set(m.code,m);
   const conceptMap=new Map();await mapLimit([...new Set(retained.map(x=>String(x.c)))],15,async code=>{const info=await fetchStockInfo(code);conceptMap.set(code,info)});
   const items=[];for(const src of retained){const industry=String(src.hybk||"");const boardRow=industryFor(industry);const same=retained.filter(x=>String(x.hybk||"")===industry).sort((a,b)=>Number(a.fbt)-Number(b.fbt)||Number(b.amount)-Number(a.amount));const posts=same.slice(0,10).map((x,i)=>({code:String(x.c),name:String(x.n),price:round(Number(x.p)/1000,2),change:round(x.zdp,2),amount:Number(x.amount)||0,turnover:Number(x.hs)||0,marketCap:0,floatMarketCap:Number(x.ltsz)||0,mainFlow:0,limitTime:timeFromFbt(x.fbt),limitTimeValue:Number(x.fbt),isLimitUp:true,role:String(x.c)===String(src.c)?"涨停源":"涨停",rank:i+1}));const info=conceptMap.get(String(src.c))||{concepts:[]};const concepts=info.concepts.length?info.concepts:[industry];items.push({time:timeFromFbt(src.fbt),timeValue:Number(src.fbt),source:{code:String(src.c),name:String(src.n),price:round(Number(src.p)/1000,2),change:round(src.zdp,2),amount:Number(src.amount)||0,turnover:Number(src.hs)||0,floatMarketCap:Number(src.ltsz)||0,boardCount:Number(src.lbc)||1,boardCountText:boardText(src.lbc),sourceInTop8:true,sourceInList:true},board:{code:boardRow?String(boardRow.f12):"",name:boardRow?String(boardRow.f14):industry,type:"industry",change:boardRow?Number(boardRow.f3)||0:0},industry,concepts,primaryConcept:concepts[0]||industry,posts})}
