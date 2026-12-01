@@ -1,6 +1,6 @@
 {
   "date": "20261201",
-  "generatedAt": "2026-12-01T04:49:26.695Z",
+  "generatedAt": "2026-12-01T04:56:44.740Z",
   "totalLimitUp": 54,
   "chainCount": 21,
   "firstBoardCount": 33,
@@ -1385,10 +1385,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "",
+        "code": "BK0476",
         "name": "装修建材",
         "type": "industry",
-        "change": 0
+        "change": 0.09
       },
       "industry": "装修建材",
       "concepts": [
@@ -1436,10 +1436,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "",
-        "name": "动物保健",
+        "code": "BK1501",
+        "name": "动物保健Ⅲ",
         "type": "industry",
-        "change": 0
+        "change": 0.4
       },
       "industry": "动物保健",
       "concepts": [
@@ -1723,10 +1723,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "",
+        "code": "BK0428",
         "name": "电力",
         "type": "industry",
-        "change": 0
+        "change": 0.05
       },
       "industry": "电力",
       "concepts": [
@@ -2020,10 +2020,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "",
+        "code": "BK1282",
         "name": "饮料乳品",
         "type": "industry",
-        "change": 0
+        "change": 0.58
       },
       "industry": "饮料乳品",
       "concepts": [
@@ -2082,10 +2082,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "",
+        "code": "BK1282",
         "name": "饮料乳品",
         "type": "industry",
-        "change": 0
+        "change": 0.58
       },
       "industry": "饮料乳品",
       "concepts": [
@@ -2146,10 +2146,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "",
-        "name": "照明设备",
+        "code": "BK1460",
+        "name": "照明设备Ⅲ",
         "type": "industry",
-        "change": 0
+        "change": 0.51
       },
       "industry": "照明设备",
       "concepts": [
@@ -2197,10 +2197,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "",
-        "name": "房地产服",
+        "code": "BK1045",
+        "name": "房地产服务",
         "type": "industry",
-        "change": 0
+        "change": 3.26
       },
       "industry": "房地产服",
       "concepts": [
@@ -2246,10 +2246,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "",
+        "code": "BK0731",
         "name": "农化制品",
         "type": "industry",
-        "change": 0
+        "change": 0.12
       },
       "industry": "农化制品",
       "concepts": [
@@ -2361,10 +2361,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "",
+        "code": "BK0731",
         "name": "农化制品",
         "type": "industry",
-        "change": 0
+        "change": 0.12
       },
       "industry": "农化制品",
       "concepts": [
@@ -2413,13 +2413,13 @@
     }
   ],
   "dashboard": {
-    "generatedAt": "2026-12-01T04:49:26.697Z",
+    "generatedAt": "2026-12-01T04:56:44.741Z",
     "asOf": "11:40",
     "session": "midday",
     "state": "退潮",
     "tone": "risk",
     "headline": "退潮：汽车零部相对较强，但需观察突破股是否继续增加",
-    "composite": 43,
+    "composite": 40,
     "dimensions": [
       {
         "key": "trend",
@@ -2431,8 +2431,8 @@
       {
         "key": "volume",
         "label": "量能度",
-        "score": 50,
-        "value": "1倍",
+        "score": 33,
+        "value": "0.75倍",
         "detail": "成交额相对20日均值"
       },
       {
@@ -2470,7 +2470,7 @@
       "previousLimitUps": 226,
       "limitDelta": -193,
       "limitDeltaPct": -85.4,
-      "turnoverRatio": 1
+      "turnoverRatio": 0.75
     },
     "moneyEffect": [],
     "history": [
@@ -2511,7 +2511,938 @@
         "stance": "defensive"
       }
     ],
-    "industries": [],
+    "industries": [
+      {
+        "type": "industry",
+        "name": "汽车零部",
+        "change": 0,
+        "limitUps": 4,
+        "chain": 3,
+        "valid": 4,
+        "total": 4,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 4,
+          "breakoutCount": 0,
+          "noBreakoutCount": 4,
+          "activeCount": 0,
+          "activePct": 0,
+          "newBreakoutsToday": 0,
+          "newBreakoutPct": 0,
+          "breakoutParticipationPct": 0,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 0,
+          "ge10": 0,
+          "positive": 0,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 0,
+          "ge10Pct": 0,
+          "positivePct": 0,
+          "downPct": 0,
+          "median": 0,
+          "average": 0,
+          "max": 0,
+          "stage": "少数抱团",
+          "tone": "neutral",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥10%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "上涨",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 0,
+              "pct": 0,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 0,
+              "pct": 0,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": []
+        }
+      },
+      {
+        "type": "industry",
+        "name": "化学制药",
+        "change": 0,
+        "limitUps": 3,
+        "chain": 0,
+        "valid": 3,
+        "total": 3,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 3,
+          "breakoutCount": 0,
+          "noBreakoutCount": 3,
+          "activeCount": 0,
+          "activePct": 0,
+          "newBreakoutsToday": 0,
+          "newBreakoutPct": 0,
+          "breakoutParticipationPct": 0,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 0,
+          "ge10": 0,
+          "positive": 0,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 0,
+          "ge10Pct": 0,
+          "positivePct": 0,
+          "downPct": 0,
+          "median": 0,
+          "average": 0,
+          "max": 0,
+          "stage": "少数抱团",
+          "tone": "neutral",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥10%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "上涨",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 0,
+              "pct": 0,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 0,
+              "pct": 0,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": []
+        }
+      },
+      {
+        "type": "industry",
+        "name": "通信设备",
+        "change": 0,
+        "limitUps": 2,
+        "chain": 1,
+        "valid": 2,
+        "total": 2,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 2,
+          "breakoutCount": 0,
+          "noBreakoutCount": 2,
+          "activeCount": 0,
+          "activePct": 0,
+          "newBreakoutsToday": 0,
+          "newBreakoutPct": 0,
+          "breakoutParticipationPct": 0,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 0,
+          "ge10": 0,
+          "positive": 0,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 0,
+          "ge10Pct": 0,
+          "positivePct": 0,
+          "downPct": 0,
+          "median": 0,
+          "average": 0,
+          "max": 0,
+          "stage": "少数抱团",
+          "tone": "neutral",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥10%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "上涨",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 0,
+              "pct": 0,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 0,
+              "pct": 0,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": []
+        }
+      },
+      {
+        "type": "industry",
+        "name": "饮料乳品",
+        "code": "BK1282",
+        "change": 0.58,
+        "limitUps": 2,
+        "chain": 0,
+        "valid": 2,
+        "total": 2,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 2,
+          "breakoutCount": 0,
+          "noBreakoutCount": 2,
+          "activeCount": 0,
+          "activePct": 0,
+          "newBreakoutsToday": 0,
+          "newBreakoutPct": 0,
+          "breakoutParticipationPct": 0,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 0,
+          "ge10": 0,
+          "positive": 0,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 0,
+          "ge10Pct": 0,
+          "positivePct": 0,
+          "downPct": 0,
+          "median": 0,
+          "average": 0,
+          "max": 0,
+          "stage": "少数抱团",
+          "tone": "neutral",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥10%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "上涨",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 0,
+              "pct": 0,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 0,
+              "pct": 0,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": []
+        }
+      },
+      {
+        "type": "industry",
+        "name": "农化制品",
+        "code": "BK0731",
+        "change": 0.12,
+        "limitUps": 2,
+        "chain": 0,
+        "valid": 2,
+        "total": 2,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 2,
+          "breakoutCount": 0,
+          "noBreakoutCount": 2,
+          "activeCount": 0,
+          "activePct": 0,
+          "newBreakoutsToday": 0,
+          "newBreakoutPct": 0,
+          "breakoutParticipationPct": 0,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 0,
+          "ge10": 0,
+          "positive": 0,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 0,
+          "ge10Pct": 0,
+          "positivePct": 0,
+          "downPct": 0,
+          "median": 0,
+          "average": 0,
+          "max": 0,
+          "stage": "少数抱团",
+          "tone": "neutral",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥10%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "上涨",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 0,
+              "pct": 0,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 0,
+              "pct": 0,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": []
+        }
+      },
+      {
+        "type": "industry",
+        "name": "元件",
+        "change": 0,
+        "limitUps": 1,
+        "chain": 1,
+        "valid": 1,
+        "total": 1,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 1,
+          "breakoutCount": 0,
+          "noBreakoutCount": 1,
+          "activeCount": 0,
+          "activePct": 0,
+          "newBreakoutsToday": 0,
+          "newBreakoutPct": 0,
+          "breakoutParticipationPct": 0,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 0,
+          "ge10": 0,
+          "positive": 0,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 0,
+          "ge10Pct": 0,
+          "positivePct": 0,
+          "downPct": 0,
+          "median": 0,
+          "average": 0,
+          "max": 0,
+          "stage": "少数抱团",
+          "tone": "neutral",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥10%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "上涨",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 0,
+              "pct": 0,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 0,
+              "pct": 0,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": []
+        }
+      },
+      {
+        "type": "industry",
+        "name": "软件开发",
+        "change": 0,
+        "limitUps": 1,
+        "chain": 1,
+        "valid": 1,
+        "total": 1,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 1,
+          "breakoutCount": 0,
+          "noBreakoutCount": 1,
+          "activeCount": 0,
+          "activePct": 0,
+          "newBreakoutsToday": 0,
+          "newBreakoutPct": 0,
+          "breakoutParticipationPct": 0,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 0,
+          "ge10": 0,
+          "positive": 0,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 0,
+          "ge10Pct": 0,
+          "positivePct": 0,
+          "downPct": 0,
+          "median": 0,
+          "average": 0,
+          "max": 0,
+          "stage": "少数抱团",
+          "tone": "neutral",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥10%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "上涨",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 0,
+              "pct": 0,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 0,
+              "pct": 0,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": []
+        }
+      },
+      {
+        "type": "industry",
+        "name": "休闲食品",
+        "change": 0,
+        "limitUps": 1,
+        "chain": 1,
+        "valid": 1,
+        "total": 1,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 1,
+          "breakoutCount": 0,
+          "noBreakoutCount": 1,
+          "activeCount": 0,
+          "activePct": 0,
+          "newBreakoutsToday": 0,
+          "newBreakoutPct": 0,
+          "breakoutParticipationPct": 0,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 0,
+          "ge10": 0,
+          "positive": 0,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 0,
+          "ge10Pct": 0,
+          "positivePct": 0,
+          "downPct": 0,
+          "median": 0,
+          "average": 0,
+          "max": 0,
+          "stage": "少数抱团",
+          "tone": "neutral",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥10%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "上涨",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 0,
+              "pct": 0,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 0,
+              "pct": 0,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": []
+        }
+      }
+    ],
     "concepts": [],
     "judgment": {
       "summary": "防守，等待情绪修复。重点看汽车零部、化学制药、通信设备的核心能否承接；若涨停数量继续下降，降低仓位。",
