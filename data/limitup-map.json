@@ -1,13 +1,13 @@
 {
   "date": "20261201",
-  "generatedAt": "2026-12-01T04:56:44.740Z",
-  "totalLimitUp": 54,
-  "chainCount": 21,
-  "firstBoardCount": 33,
-  "exported": 33,
-  "excludedCount": 21,
-  "filteredChainCount": 13,
-  "filteredFirstCount": 20,
+  "generatedAt": "2026-12-01T05:02:03.575Z",
+  "totalLimitUp": 51,
+  "chainCount": 20,
+  "firstBoardCount": 31,
+  "exported": 29,
+  "excludedCount": 22,
+  "filteredChainCount": 12,
+  "filteredFirstCount": 17,
   "filter": "exclude-ST-loss-severe-decline-BSE",
   "methodology": "每只股票独立识别20日新高突破；涨停梯队保留首板与连板并排除北交所、ST和财务异常。",
   "excluded": [
@@ -262,6 +262,18 @@
       "netProfit": null,
       "netProfitYoY": null,
       "roe": null
+    },
+    {
+      "code": "000011",
+      "name": "深物业A",
+      "boardCount": 1,
+      "boardCountText": "首板 · 1板",
+      "industry": "房地产开",
+      "reason": "最新报告亏损",
+      "reportType": "",
+      "netProfit": null,
+      "netProfitYoY": null,
+      "roe": null
     }
   ],
   "items": [
@@ -273,8 +285,8 @@
         "name": "证通电子",
         "price": 9.39,
         "change": 9.95,
-        "amount": 138791740,
-        "turnover": 2.7679405212402344,
+        "amount": 146492479,
+        "turnover": 2.9215173721313477,
         "floatMarketCap": 5014260112.68,
         "boardCount": 5,
         "boardCountText": "连板 5",
@@ -332,8 +344,8 @@
           "name": "证通电子",
           "price": 9.39,
           "change": 9.95,
-          "amount": 138791740,
-          "turnover": 2.7679405212402344,
+          "amount": 146492479,
+          "turnover": 2.9215173721313477,
           "marketCap": 0,
           "floatMarketCap": 5014260112.68,
           "mainFlow": 0,
@@ -353,8 +365,8 @@
         "name": "拓维信息",
         "price": 27.91,
         "change": 10.01,
-        "amount": 1813073808,
-        "turnover": 5.668330192565918,
+        "amount": 1825521664,
+        "turnover": 5.707244873046875,
         "floatMarketCap": 31987803974.71,
         "boardCount": 4,
         "boardCountText": "连板 4",
@@ -396,8 +408,8 @@
           "name": "拓维信息",
           "price": 27.91,
           "change": 10.01,
-          "amount": 1813073808,
-          "turnover": 5.668330192565918,
+          "amount": 1825521664,
+          "turnover": 5.707244873046875,
           "marketCap": 0,
           "floatMarketCap": 31987803974.71,
           "mainFlow": 0,
@@ -417,8 +429,8 @@
         "name": "安邦护卫",
         "price": 43.65,
         "change": 10.01,
-        "amount": 11475149,
-        "turnover": 0.41333508491516113,
+        "amount": 11571179,
+        "turnover": 0.416794091463089,
         "floatMarketCap": 2776233891.15,
         "boardCount": 4,
         "boardCountText": "连板 4",
@@ -448,8 +460,8 @@
           "name": "安邦护卫",
           "price": 43.65,
           "change": 10.01,
-          "amount": 11475149,
-          "turnover": 0.41333508491516113,
+          "amount": 11571179,
+          "turnover": 0.416794091463089,
           "marketCap": 0,
           "floatMarketCap": 2776233891.15,
           "mainFlow": 0,
@@ -469,8 +481,8 @@
         "name": "天创股份",
         "price": 17.91,
         "change": 10.01,
-        "amount": 19425186,
-        "turnover": 0.2551821768283844,
+        "amount": 21325437,
+        "turnover": 0.28014513850212097,
         "floatMarketCap": 7612281640.440001,
         "boardCount": 3,
         "boardCountText": "连板 3",
@@ -501,8 +513,8 @@
           "name": "天创股份",
           "price": 17.91,
           "change": 10.01,
-          "amount": 19425186,
-          "turnover": 0.2551821768283844,
+          "amount": 21325437,
+          "turnover": 0.28014513850212097,
           "marketCap": 0,
           "floatMarketCap": 7612281640.440001,
           "mainFlow": 0,
@@ -522,8 +534,8 @@
         "name": "蔚蓝生物",
         "price": 13.94,
         "change": 10.02,
-        "amount": 150577650,
-        "turnover": 4.269014835357666,
+        "amount": 151352714,
+        "turnover": 4.290988445281982,
         "floatMarketCap": 3527222392.04,
         "boardCount": 3,
         "boardCountText": "连板 3",
@@ -558,8 +570,8 @@
           "name": "蔚蓝生物",
           "price": 13.94,
           "change": 10.02,
-          "amount": 150577650,
-          "turnover": 4.269014835357666,
+          "amount": 151352714,
+          "turnover": 4.290988445281982,
           "marketCap": 0,
           "floatMarketCap": 3527222392.04,
           "mainFlow": 0,
@@ -579,8 +591,8 @@
         "name": "飞亚达",
         "price": 26.46,
         "change": 10.02,
-        "amount": 234667866,
-        "turnover": 2.4435372352600098,
+        "amount": 235527816,
+        "turnover": 2.4524550437927246,
         "floatMarketCap": 9643024690.74,
         "boardCount": 3,
         "boardCountText": "连板 3",
@@ -610,8 +622,8 @@
           "name": "飞亚达",
           "price": 26.46,
           "change": 10.02,
-          "amount": 234667866,
-          "turnover": 2.4435372352600098,
+          "amount": 235527816,
+          "turnover": 2.4524550437927246,
           "marketCap": 0,
           "floatMarketCap": 9643024690.74,
           "mainFlow": 0,
@@ -631,8 +643,8 @@
         "name": "北特科技",
         "price": 54.65,
         "change": 10,
-        "amount": 551975344,
-        "turnover": 2.947462797164917,
+        "amount": 566107840,
+        "turnover": 3.02211856842041,
         "floatMarketCap": 18930203389.75,
         "boardCount": 3,
         "boardCountText": "连板 3",
@@ -660,8 +672,8 @@
           "name": "顺景科技",
           "price": 4.3,
           "change": 9.97,
-          "amount": 419112480,
-          "turnover": 14.217467308044434,
+          "amount": 420185760,
+          "turnover": 14.253376960754395,
           "marketCap": 0,
           "floatMarketCap": 2988882824.7,
           "mainFlow": 0,
@@ -676,8 +688,8 @@
           "name": "北特科技",
           "price": 54.65,
           "change": 10,
-          "amount": 551975344,
-          "turnover": 2.947462797164917,
+          "amount": 566107840,
+          "turnover": 3.02211856842041,
           "marketCap": 0,
           "floatMarketCap": 18930203389.75,
           "mainFlow": 0,
@@ -692,8 +704,8 @@
           "name": "建设工业",
           "price": 22.65,
           "change": 10,
-          "amount": 355723344,
-          "turnover": 1.5662213563919067,
+          "amount": 358901136,
+          "turnover": 1.5798026323318481,
           "marketCap": 0,
           "floatMarketCap": 23398365218.55,
           "mainFlow": 0,
@@ -708,8 +720,8 @@
           "name": "华懋科技",
           "price": 47.93,
           "change": 10.01,
-          "amount": 799203472,
-          "turnover": 5.119534015655518,
+          "amount": 886770464,
+          "turnover": 5.674459934234619,
           "marketCap": 0,
           "floatMarketCap": 15792841009.27,
           "mainFlow": 0,
@@ -729,8 +741,8 @@
         "name": "华懋科技",
         "price": 47.93,
         "change": 10.01,
-        "amount": 799203472,
-        "turnover": 5.119534015655518,
+        "amount": 886770464,
+        "turnover": 5.674459934234619,
         "floatMarketCap": 15792841009.27,
         "boardCount": 3,
         "boardCountText": "连板 3",
@@ -759,8 +771,8 @@
           "name": "顺景科技",
           "price": 4.3,
           "change": 9.97,
-          "amount": 419112480,
-          "turnover": 14.217467308044434,
+          "amount": 420185760,
+          "turnover": 14.253376960754395,
           "marketCap": 0,
           "floatMarketCap": 2988882824.7,
           "mainFlow": 0,
@@ -775,8 +787,8 @@
           "name": "北特科技",
           "price": 54.65,
           "change": 10,
-          "amount": 551975344,
-          "turnover": 2.947462797164917,
+          "amount": 566107840,
+          "turnover": 3.02211856842041,
           "marketCap": 0,
           "floatMarketCap": 18930203389.75,
           "mainFlow": 0,
@@ -791,8 +803,8 @@
           "name": "建设工业",
           "price": 22.65,
           "change": 10,
-          "amount": 355723344,
-          "turnover": 1.5662213563919067,
+          "amount": 358901136,
+          "turnover": 1.5798026323318481,
           "marketCap": 0,
           "floatMarketCap": 23398365218.55,
           "mainFlow": 0,
@@ -807,8 +819,8 @@
           "name": "华懋科技",
           "price": 47.93,
           "change": 10.01,
-          "amount": 799203472,
-          "turnover": 5.119534015655518,
+          "amount": 886770464,
+          "turnover": 5.674459934234619,
           "marketCap": 0,
           "floatMarketCap": 15792841009.27,
           "mainFlow": 0,
@@ -828,8 +840,8 @@
         "name": "光迅科技",
         "price": 105.34,
         "change": 10,
-        "amount": 3480698288,
-        "turnover": 4.250345706939697,
+        "amount": 3497689632,
+        "turnover": 4.270866394042969,
         "floatMarketCap": 82800374075.68001,
         "boardCount": 3,
         "boardCountText": "连板 3",
@@ -872,8 +884,8 @@
           "name": "光迅科技",
           "price": 105.34,
           "change": 10,
-          "amount": 3480698288,
-          "turnover": 4.250345706939697,
+          "amount": 3497689632,
+          "turnover": 4.270866394042969,
           "marketCap": 0,
           "floatMarketCap": 82800374075.68001,
           "mainFlow": 0,
@@ -888,8 +900,8 @@
           "name": "神宇股份",
           "price": 24.6,
           "change": 20,
-          "amount": 546672288,
-          "turnover": 18.25628089904785,
+          "amount": 549277424,
+          "turnover": 18.339885711669922,
           "marketCap": 0,
           "floatMarketCap": 3116036563.8,
           "mainFlow": 0,
@@ -902,60 +914,6 @@
       ]
     },
     {
-      "time": "09:40:46",
-      "timeValue": 94046,
-      "source": {
-        "code": "603186",
-        "name": "华正新材",
-        "price": 151.56,
-        "change": 10,
-        "amount": 2134696688,
-        "turnover": 9.04932975769043,
-        "floatMarketCap": 23763170908.08,
-        "boardCount": 3,
-        "boardCountText": "连板 3",
-        "sourceInTop8": true,
-        "sourceInList": true
-      },
-      "board": {
-        "code": "",
-        "name": "元件",
-        "type": "industry",
-        "change": 0
-      },
-      "industry": "元件",
-      "concepts": [
-        "锂电池概念",
-        "5G概念",
-        "冷链物流",
-        "华为概念",
-        "PCB",
-        "半导体概念",
-        "固态电池",
-        "电池技术",
-        "通信技术"
-      ],
-      "primaryConcept": "锂电池概念",
-      "posts": [
-        {
-          "code": "603186",
-          "name": "华正新材",
-          "price": 151.56,
-          "change": 10,
-          "amount": 2134696688,
-          "turnover": 9.04932975769043,
-          "marketCap": 0,
-          "floatMarketCap": 23763170908.08,
-          "mainFlow": 0,
-          "limitTime": "09:40:46",
-          "limitTimeValue": 94046,
-          "isLimitUp": true,
-          "role": "涨停源",
-          "rank": 1
-        }
-      ]
-    },
-    {
       "time": "09:25:02",
       "timeValue": 92502,
       "source": {
@@ -963,8 +921,8 @@
         "name": "顺景科技",
         "price": 4.3,
         "change": 9.97,
-        "amount": 419112480,
-        "turnover": 14.217467308044434,
+        "amount": 420185760,
+        "turnover": 14.253376960754395,
         "floatMarketCap": 2988882824.7,
         "boardCount": 2,
         "boardCountText": "连板 2",
@@ -998,8 +956,8 @@
           "name": "顺景科技",
           "price": 4.3,
           "change": 9.97,
-          "amount": 419112480,
-          "turnover": 14.217467308044434,
+          "amount": 420185760,
+          "turnover": 14.253376960754395,
           "marketCap": 0,
           "floatMarketCap": 2988882824.7,
           "mainFlow": 0,
@@ -1014,8 +972,8 @@
           "name": "北特科技",
           "price": 54.65,
           "change": 10,
-          "amount": 551975344,
-          "turnover": 2.947462797164917,
+          "amount": 566107840,
+          "turnover": 3.02211856842041,
           "marketCap": 0,
           "floatMarketCap": 18930203389.75,
           "mainFlow": 0,
@@ -1030,8 +988,8 @@
           "name": "建设工业",
           "price": 22.65,
           "change": 10,
-          "amount": 355723344,
-          "turnover": 1.5662213563919067,
+          "amount": 358901136,
+          "turnover": 1.5798026323318481,
           "marketCap": 0,
           "floatMarketCap": 23398365218.55,
           "mainFlow": 0,
@@ -1046,8 +1004,8 @@
           "name": "华懋科技",
           "price": 47.93,
           "change": 10.01,
-          "amount": 799203472,
-          "turnover": 5.119534015655518,
+          "amount": 886770464,
+          "turnover": 5.674459934234619,
           "marketCap": 0,
           "floatMarketCap": 15792841009.27,
           "mainFlow": 0,
@@ -1067,8 +1025,8 @@
         "name": "祥和实业",
         "price": 11.53,
         "change": 10.02,
-        "amount": 152275241,
-        "turnover": 4.02105188369751,
+        "amount": 152611917,
+        "turnover": 4.0298261642456055,
         "floatMarketCap": 3837031285.1499996,
         "boardCount": 2,
         "boardCountText": "连板 2",
@@ -1096,8 +1054,8 @@
           "name": "祥和实业",
           "price": 11.53,
           "change": 10.02,
-          "amount": 152275241,
-          "turnover": 4.02105188369751,
+          "amount": 152611917,
+          "turnover": 4.0298261642456055,
           "marketCap": 0,
           "floatMarketCap": 3837031285.1499996,
           "mainFlow": 0,
@@ -1117,8 +1075,8 @@
         "name": "黑芝麻",
         "price": 6.05,
         "change": 10,
-        "amount": 743775248,
-        "turnover": 17.319215774536133,
+        "amount": 747195312,
+        "turnover": 17.395748138427734,
         "floatMarketCap": 4468751956.349999,
         "boardCount": 2,
         "boardCountText": "连板 2",
@@ -1149,8 +1107,8 @@
           "name": "黑芝麻",
           "price": 6.05,
           "change": 10,
-          "amount": 743775248,
-          "turnover": 17.319215774536133,
+          "amount": 747195312,
+          "turnover": 17.395748138427734,
           "marketCap": 0,
           "floatMarketCap": 4468751956.349999,
           "mainFlow": 0,
@@ -1170,8 +1128,8 @@
         "name": "丽尚国潮",
         "price": 3.98,
         "change": 9.94,
-        "amount": 15586874,
-        "turnover": 0.5148513317108154,
+        "amount": 15828062,
+        "turnover": 0.5228180289268494,
         "floatMarketCap": 3027451460.08,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -1198,8 +1156,8 @@
           "name": "丽尚国潮",
           "price": 3.98,
           "change": 9.94,
-          "amount": 15586874,
-          "turnover": 0.5148513317108154,
+          "amount": 15828062,
+          "turnover": 0.5228180289268494,
           "marketCap": 0,
           "floatMarketCap": 3027451460.08,
           "mainFlow": 0,
@@ -1219,8 +1177,8 @@
         "name": "振华股份",
         "price": 22.06,
         "change": 10.02,
-        "amount": 364609440,
-        "turnover": 2.2056005001068115,
+        "amount": 366901472,
+        "turnover": 2.2193524837493896,
         "floatMarketCap": 16666890412.24,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -1251,8 +1209,8 @@
           "name": "振华股份",
           "price": 22.06,
           "change": 10.02,
-          "amount": 364609440,
-          "turnover": 2.2056005001068115,
+          "amount": 366901472,
+          "turnover": 2.2193524837493896,
           "marketCap": 0,
           "floatMarketCap": 16666890412.24,
           "mainFlow": 0,
@@ -1272,8 +1230,8 @@
         "name": "建设工业",
         "price": 22.65,
         "change": 10,
-        "amount": 355723344,
-        "turnover": 1.5662213563919067,
+        "amount": 358901136,
+        "turnover": 1.5798026323318481,
         "floatMarketCap": 23398365218.55,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -1307,8 +1265,8 @@
           "name": "顺景科技",
           "price": 4.3,
           "change": 9.97,
-          "amount": 419112480,
-          "turnover": 14.217467308044434,
+          "amount": 420185760,
+          "turnover": 14.253376960754395,
           "marketCap": 0,
           "floatMarketCap": 2988882824.7,
           "mainFlow": 0,
@@ -1323,8 +1281,8 @@
           "name": "北特科技",
           "price": 54.65,
           "change": 10,
-          "amount": 551975344,
-          "turnover": 2.947462797164917,
+          "amount": 566107840,
+          "turnover": 3.02211856842041,
           "marketCap": 0,
           "floatMarketCap": 18930203389.75,
           "mainFlow": 0,
@@ -1339,8 +1297,8 @@
           "name": "建设工业",
           "price": 22.65,
           "change": 10,
-          "amount": 355723344,
-          "turnover": 1.5662213563919067,
+          "amount": 358901136,
+          "turnover": 1.5798026323318481,
           "marketCap": 0,
           "floatMarketCap": 23398365218.55,
           "mainFlow": 0,
@@ -1355,8 +1313,8 @@
           "name": "华懋科技",
           "price": 47.93,
           "change": 10.01,
-          "amount": 799203472,
-          "turnover": 5.119534015655518,
+          "amount": 886770464,
+          "turnover": 5.674459934234619,
           "marketCap": 0,
           "floatMarketCap": 15792841009.27,
           "mainFlow": 0,
@@ -1376,8 +1334,8 @@
         "name": "青龙管业",
         "price": 10.09,
         "change": 10.03,
-        "amount": 148314897,
-        "turnover": 4.467613220214844,
+        "amount": 149411680,
+        "turnover": 4.500208377838135,
         "floatMarketCap": 3364881812,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -1385,10 +1343,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "BK0476",
+        "code": "",
         "name": "装修建材",
         "type": "industry",
-        "change": 0.09
+        "change": 0
       },
       "industry": "装修建材",
       "concepts": [
@@ -1406,8 +1364,8 @@
           "name": "青龙管业",
           "price": 10.09,
           "change": 10.03,
-          "amount": 148314897,
-          "turnover": 4.467613220214844,
+          "amount": 149411680,
+          "turnover": 4.500208377838135,
           "marketCap": 0,
           "floatMarketCap": 3364881812,
           "mainFlow": 0,
@@ -1427,8 +1385,8 @@
         "name": "绿康生化",
         "price": 18.02,
         "change": 10.01,
-        "amount": 12638604,
-        "turnover": 0.6790264844894409,
+        "amount": 12645812,
+        "turnover": 0.679398775100708,
         "floatMarketCap": 1935946642.4199998,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -1436,10 +1394,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "BK1501",
-        "name": "动物保健Ⅲ",
+        "code": "",
+        "name": "动物保健",
         "type": "industry",
-        "change": 0.4
+        "change": 0
       },
       "industry": "动物保健",
       "concepts": [
@@ -1452,8 +1410,8 @@
           "name": "绿康生化",
           "price": 18.02,
           "change": 10.01,
-          "amount": 12638604,
-          "turnover": 0.6790264844894409,
+          "amount": 12645812,
+          "turnover": 0.679398775100708,
           "marketCap": 0,
           "floatMarketCap": 1935946642.4199998,
           "mainFlow": 0,
@@ -1466,85 +1424,6 @@
       ]
     },
     {
-      "time": "09:36:33",
-      "timeValue": 93633,
-      "source": {
-        "code": "002693",
-        "name": "双成药业",
-        "price": 8.07,
-        "change": 9.95,
-        "amount": 199052611,
-        "turnover": 6.092925071716309,
-        "floatMarketCap": 3316621479.7200003,
-        "boardCount": 1,
-        "boardCountText": "首板 · 1板",
-        "sourceInTop8": true,
-        "sourceInList": true
-      },
-      "board": {
-        "code": "",
-        "name": "化学制药",
-        "type": "industry",
-        "change": 0
-      },
-      "industry": "化学制药",
-      "concepts": [
-        "合成生物",
-        "海南自贸"
-      ],
-      "primaryConcept": "合成生物",
-      "posts": [
-        {
-          "code": "002693",
-          "name": "双成药业",
-          "price": 8.07,
-          "change": 9.95,
-          "amount": 199052611,
-          "turnover": 6.092925071716309,
-          "marketCap": 0,
-          "floatMarketCap": 3316621479.7200003,
-          "mainFlow": 0,
-          "limitTime": "09:36:33",
-          "limitTimeValue": 93633,
-          "isLimitUp": true,
-          "role": "涨停源",
-          "rank": 1
-        },
-        {
-          "code": "605507",
-          "name": "国邦医药",
-          "price": 16.58,
-          "change": 10.02,
-          "amount": 289332160,
-          "turnover": 2.2721714973449707,
-          "marketCap": 0,
-          "floatMarketCap": 12971411081.999998,
-          "mainFlow": 0,
-          "limitTime": "09:38:15",
-          "limitTimeValue": 93815,
-          "isLimitUp": true,
-          "role": "涨停",
-          "rank": 2
-        },
-        {
-          "code": "300381",
-          "name": "溢多利",
-          "price": 6.11,
-          "change": 20.04,
-          "amount": 194793663,
-          "turnover": 6.9702324867248535,
-          "marketCap": 0,
-          "floatMarketCap": 2923348893.1400003,
-          "mainFlow": 0,
-          "limitTime": "09:38:48",
-          "limitTimeValue": 93848,
-          "isLimitUp": true,
-          "role": "涨停",
-          "rank": 3
-        }
-      ]
-    },
-    {
       "time": "09:38:15",
       "timeValue": 93815,
       "source": {
@@ -1552,8 +1431,8 @@
         "name": "国邦医药",
         "price": 16.58,
         "change": 10.02,
-        "amount": 289332160,
-        "turnover": 2.2721714973449707,
+        "amount": 292379232,
+        "turnover": 2.2956621646881104,
         "floatMarketCap": 12971411081.999998,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -1577,28 +1456,12 @@
       "primaryConcept": "宠物经济",
       "posts": [
         {
-          "code": "002693",
-          "name": "双成药业",
-          "price": 8.07,
-          "change": 9.95,
-          "amount": 199052611,
-          "turnover": 6.092925071716309,
-          "marketCap": 0,
-          "floatMarketCap": 3316621479.7200003,
-          "mainFlow": 0,
-          "limitTime": "09:36:33",
-          "limitTimeValue": 93633,
-          "isLimitUp": true,
-          "role": "涨停",
-          "rank": 1
-        },
-        {
           "code": "605507",
           "name": "国邦医药",
           "price": 16.58,
           "change": 10.02,
-          "amount": 289332160,
-          "turnover": 2.2721714973449707,
+          "amount": 292379232,
+          "turnover": 2.2956621646881104,
           "marketCap": 0,
           "floatMarketCap": 12971411081.999998,
           "mainFlow": 0,
@@ -1606,15 +1469,15 @@
           "limitTimeValue": 93815,
           "isLimitUp": true,
           "role": "涨停源",
-          "rank": 2
+          "rank": 1
         },
         {
           "code": "300381",
           "name": "溢多利",
           "price": 6.11,
           "change": 20.04,
-          "amount": 194793663,
-          "turnover": 6.9702324867248535,
+          "amount": 199310786,
+          "turnover": 7.124751091003418,
           "marketCap": 0,
           "floatMarketCap": 2923348893.1400003,
           "mainFlow": 0,
@@ -1622,7 +1485,7 @@
           "limitTimeValue": 93848,
           "isLimitUp": true,
           "role": "涨停",
-          "rank": 3
+          "rank": 2
         }
       ]
     },
@@ -1634,8 +1497,8 @@
         "name": "溢多利",
         "price": 6.11,
         "change": 20.04,
-        "amount": 194793663,
-        "turnover": 6.9702324867248535,
+        "amount": 199310786,
+        "turnover": 7.124751091003418,
         "floatMarketCap": 2923348893.1400003,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -1657,28 +1520,12 @@
       "primaryConcept": "生态农业",
       "posts": [
         {
-          "code": "002693",
-          "name": "双成药业",
-          "price": 8.07,
-          "change": 9.95,
-          "amount": 199052611,
-          "turnover": 6.092925071716309,
-          "marketCap": 0,
-          "floatMarketCap": 3316621479.7200003,
-          "mainFlow": 0,
-          "limitTime": "09:36:33",
-          "limitTimeValue": 93633,
-          "isLimitUp": true,
-          "role": "涨停",
-          "rank": 1
-        },
-        {
           "code": "605507",
           "name": "国邦医药",
           "price": 16.58,
           "change": 10.02,
-          "amount": 289332160,
-          "turnover": 2.2721714973449707,
+          "amount": 292379232,
+          "turnover": 2.2956621646881104,
           "marketCap": 0,
           "floatMarketCap": 12971411081.999998,
           "mainFlow": 0,
@@ -1686,15 +1533,15 @@
           "limitTimeValue": 93815,
           "isLimitUp": true,
           "role": "涨停",
-          "rank": 2
+          "rank": 1
         },
         {
           "code": "300381",
           "name": "溢多利",
           "price": 6.11,
           "change": 20.04,
-          "amount": 194793663,
-          "turnover": 6.9702324867248535,
+          "amount": 199310786,
+          "turnover": 7.124751091003418,
           "marketCap": 0,
           "floatMarketCap": 2923348893.1400003,
           "mainFlow": 0,
@@ -1702,7 +1549,7 @@
           "limitTimeValue": 93848,
           "isLimitUp": true,
           "role": "涨停源",
-          "rank": 3
+          "rank": 2
         }
       ]
     },
@@ -1714,8 +1561,8 @@
         "name": "西昌电力",
         "price": 9.53,
         "change": 10.05,
-        "amount": 51760651,
-        "turnover": 1.5339902639389038,
+        "amount": 52295284,
+        "turnover": 1.5493783950805664,
         "floatMarketCap": 3474328275,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -1723,10 +1570,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "BK0428",
+        "code": "",
         "name": "电力",
         "type": "industry",
-        "change": 0.05
+        "change": 0
       },
       "industry": "电力",
       "concepts": [
@@ -1744,60 +1591,13 @@
           "name": "西昌电力",
           "price": 9.53,
           "change": 10.05,
-          "amount": 51760651,
-          "turnover": 1.5339902639389038,
+          "amount": 52295284,
+          "turnover": 1.5493783950805664,
           "marketCap": 0,
           "floatMarketCap": 3474328275,
           "mainFlow": 0,
           "limitTime": "09:43:27",
           "limitTimeValue": 94327,
-          "isLimitUp": true,
-          "role": "涨停源",
-          "rank": 1
-        }
-      ]
-    },
-    {
-      "time": "09:43:40",
-      "timeValue": 94340,
-      "source": {
-        "code": "600130",
-        "name": "波导股份",
-        "price": 3.96,
-        "change": 10,
-        "amount": 120211604,
-        "turnover": 4.17603874206543,
-        "floatMarketCap": 2951150400,
-        "boardCount": 1,
-        "boardCountText": "首板 · 1板",
-        "sourceInTop8": true,
-        "sourceInList": true
-      },
-      "board": {
-        "code": "",
-        "name": "消费电子",
-        "type": "industry",
-        "change": 0
-      },
-      "industry": "消费电子",
-      "concepts": [
-        "长江三角",
-        "汽车电子"
-      ],
-      "primaryConcept": "长江三角",
-      "posts": [
-        {
-          "code": "600130",
-          "name": "波导股份",
-          "price": 3.96,
-          "change": 10,
-          "amount": 120211604,
-          "turnover": 4.17603874206543,
-          "marketCap": 0,
-          "floatMarketCap": 2951150400,
-          "mainFlow": 0,
-          "limitTime": "09:43:40",
-          "limitTimeValue": 94340,
           "isLimitUp": true,
           "role": "涨停源",
           "rank": 1
@@ -1812,8 +1612,8 @@
         "name": "双星新材",
         "price": 8.67,
         "change": 10.03,
-        "amount": 398747360,
-        "turnover": 5.448920249938965,
+        "amount": 402755504,
+        "turnover": 5.501063823699951,
         "floatMarketCap": 7686750801.96,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -1848,8 +1648,8 @@
           "name": "双星新材",
           "price": 8.67,
           "change": 10.03,
-          "amount": 398747360,
-          "turnover": 5.448920249938965,
+          "amount": 402755504,
+          "turnover": 5.501063823699951,
           "marketCap": 0,
           "floatMarketCap": 7686750801.96,
           "mainFlow": 0,
@@ -1869,8 +1669,8 @@
         "name": "神宇股份",
         "price": 24.6,
         "change": 20,
-        "amount": 546672288,
-        "turnover": 18.25628089904785,
+        "amount": 549277424,
+        "turnover": 18.339885711669922,
         "floatMarketCap": 3116036563.8,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -1905,8 +1705,8 @@
           "name": "光迅科技",
           "price": 105.34,
           "change": 10,
-          "amount": 3480698288,
-          "turnover": 4.250345706939697,
+          "amount": 3497689632,
+          "turnover": 4.270866394042969,
           "marketCap": 0,
           "floatMarketCap": 82800374075.68001,
           "mainFlow": 0,
@@ -1921,8 +1721,8 @@
           "name": "神宇股份",
           "price": 24.6,
           "change": 20,
-          "amount": 546672288,
-          "turnover": 18.25628089904785,
+          "amount": 549277424,
+          "turnover": 18.339885711669922,
           "marketCap": 0,
           "floatMarketCap": 3116036563.8,
           "mainFlow": 0,
@@ -1935,75 +1735,6 @@
       ]
     },
     {
-      "time": "10:08:15",
-      "timeValue": 100815,
-      "source": {
-        "code": "000733",
-        "name": "振华科技",
-        "price": 37.3,
-        "change": 10,
-        "amount": 961638368,
-        "turnover": 4.751155853271484,
-        "floatMarketCap": 20667336221.3,
-        "boardCount": 1,
-        "boardCountText": "首板 · 1板",
-        "sourceInTop8": true,
-        "sourceInList": true
-      },
-      "board": {
-        "code": "",
-        "name": "军工电子",
-        "type": "industry",
-        "change": 0
-      },
-      "industry": "军工电子",
-      "concepts": [
-        "军工",
-        "参股券商",
-        "物联网",
-        "锂电池概念",
-        "西部大开发",
-        "央国企改革",
-        "超级电容",
-        "无人机",
-        "军民融合",
-        "大飞机",
-        "MLCC",
-        "芯片概念",
-        "新能源车",
-        "氮化镓",
-        "半导体概念",
-        "商业航天",
-        "被动元件概念",
-        "碳化硅",
-        "储能概念",
-        "IGBT概念",
-        "CPO概念",
-        "光通信模块",
-        "低空经济",
-        "电池技术"
-      ],
-      "primaryConcept": "军工",
-      "posts": [
-        {
-          "code": "000733",
-          "name": "振华科技",
-          "price": 37.3,
-          "change": 10,
-          "amount": 961638368,
-          "turnover": 4.751155853271484,
-          "marketCap": 0,
-          "floatMarketCap": 20667336221.3,
-          "mainFlow": 0,
-          "limitTime": "10:08:15",
-          "limitTimeValue": 100815,
-          "isLimitUp": true,
-          "role": "涨停源",
-          "rank": 1
-        }
-      ]
-    },
-    {
       "time": "10:21:20",
       "timeValue": 102120,
       "source": {
@@ -2011,8 +1742,8 @@
         "name": "香飘飘",
         "price": 11.23,
         "change": 9.99,
-        "amount": 110107041,
-        "turnover": 2.4528679847717285,
+        "amount": 111641059,
+        "turnover": 2.4859533309936523,
         "floatMarketCap": 4636576143,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -2020,10 +1751,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "BK1282",
+        "code": "",
         "name": "饮料乳品",
         "type": "industry",
-        "change": 0.58
+        "change": 0
       },
       "industry": "饮料乳品",
       "concepts": [
@@ -2036,8 +1767,8 @@
           "name": "香飘飘",
           "price": 11.23,
           "change": 9.99,
-          "amount": 110107041,
-          "turnover": 2.4528679847717285,
+          "amount": 111641059,
+          "turnover": 2.4859533309936523,
           "marketCap": 0,
           "floatMarketCap": 4636576143,
           "mainFlow": 0,
@@ -2052,8 +1783,8 @@
           "name": "阳光乳业",
           "price": 13.2,
           "change": 10,
-          "amount": 493981680,
-          "turnover": 13.812960624694824,
+          "amount": 495778192,
+          "turnover": 13.86111068725586,
           "marketCap": 0,
           "floatMarketCap": 3731112000,
           "mainFlow": 0,
@@ -2073,8 +1804,8 @@
         "name": "阳光乳业",
         "price": 13.2,
         "change": 10,
-        "amount": 493981680,
-        "turnover": 13.812960624694824,
+        "amount": 495778192,
+        "turnover": 13.86111068725586,
         "floatMarketCap": 3731112000,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -2082,10 +1813,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "BK1282",
+        "code": "",
         "name": "饮料乳品",
         "type": "industry",
-        "change": 0.58
+        "change": 0
       },
       "industry": "饮料乳品",
       "concepts": [
@@ -2100,8 +1831,8 @@
           "name": "香飘飘",
           "price": 11.23,
           "change": 9.99,
-          "amount": 110107041,
-          "turnover": 2.4528679847717285,
+          "amount": 111641059,
+          "turnover": 2.4859533309936523,
           "marketCap": 0,
           "floatMarketCap": 4636576143,
           "mainFlow": 0,
@@ -2116,8 +1847,8 @@
           "name": "阳光乳业",
           "price": 13.2,
           "change": 10,
-          "amount": 493981680,
-          "turnover": 13.812960624694824,
+          "amount": 495778192,
+          "turnover": 13.86111068725586,
           "marketCap": 0,
           "floatMarketCap": 3731112000,
           "mainFlow": 0,
@@ -2137,8 +1868,8 @@
         "name": "海洋王",
         "price": 10.81,
         "change": 9.97,
-        "amount": 691897824,
-        "turnover": 12.022024154663086,
+        "amount": 693868496,
+        "turnover": 12.054167747497559,
         "floatMarketCap": 6130698444.21,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -2146,10 +1877,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "BK1460",
-        "name": "照明设备Ⅲ",
+        "code": "",
+        "name": "照明设备",
         "type": "industry",
-        "change": 0.51
+        "change": 0
       },
       "industry": "照明设备",
       "concepts": [
@@ -2167,8 +1898,8 @@
           "name": "海洋王",
           "price": 10.81,
           "change": 9.97,
-          "amount": 691897824,
-          "turnover": 12.022024154663086,
+          "amount": 693868496,
+          "turnover": 12.054167747497559,
           "marketCap": 0,
           "floatMarketCap": 6130698444.21,
           "mainFlow": 0,
@@ -2188,8 +1919,8 @@
         "name": "新大正",
         "price": 8.51,
         "change": 9.95,
-        "amount": 64044444,
-        "turnover": 3.6776816844940186,
+        "amount": 65080962,
+        "turnover": 3.7348272800445557,
         "floatMarketCap": 1813823757.27,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -2197,10 +1928,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "BK1045",
-        "name": "房地产服务",
+        "code": "",
+        "name": "房地产服",
         "type": "industry",
-        "change": 3.26
+        "change": 0
       },
       "industry": "房地产服",
       "concepts": [
@@ -2216,8 +1947,8 @@
           "name": "新大正",
           "price": 8.51,
           "change": 9.95,
-          "amount": 64044444,
-          "turnover": 3.6776816844940186,
+          "amount": 65080962,
+          "turnover": 3.7348272800445557,
           "marketCap": 0,
           "floatMarketCap": 1813823757.27,
           "mainFlow": 0,
@@ -2237,8 +1968,8 @@
         "name": "美邦股份",
         "price": 16.89,
         "change": 10.03,
-        "amount": 54305774,
-        "turnover": 2.444446086883545,
+        "amount": 54729713,
+        "turnover": 2.4630110263824463,
         "floatMarketCap": 2283528000,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -2246,10 +1977,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "BK0731",
+        "code": "",
         "name": "农化制品",
         "type": "industry",
-        "change": 0.12
+        "change": 0
       },
       "industry": "农化制品",
       "concepts": [
@@ -2263,8 +1994,8 @@
           "name": "美邦股份",
           "price": 16.89,
           "change": 10.03,
-          "amount": 54305774,
-          "turnover": 2.444446086883545,
+          "amount": 54729713,
+          "turnover": 2.4630110263824463,
           "marketCap": 0,
           "floatMarketCap": 2283528000,
           "mainFlow": 0,
@@ -2279,8 +2010,8 @@
           "name": "红太阳",
           "price": 4.71,
           "change": 10.05,
-          "amount": 498266784,
-          "turnover": 10.101494789123535,
+          "amount": 505202016,
+          "turnover": 10.23393726348877,
           "marketCap": 0,
           "floatMarketCap": 5236389623.55,
           "mainFlow": 0,
@@ -2300,8 +2031,8 @@
         "name": "中原环保",
         "price": 7.29,
         "change": 9.95,
-        "amount": 132133161,
-        "turnover": 1.8957698345184326,
+        "amount": 137638569,
+        "turnover": 1.9732513427734375,
         "floatMarketCap": 7105449917.52,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -2331,8 +2062,8 @@
           "name": "中原环保",
           "price": 7.29,
           "change": 9.95,
-          "amount": 132133161,
-          "turnover": 1.8957698345184326,
+          "amount": 137638569,
+          "turnover": 1.9732513427734375,
           "marketCap": 0,
           "floatMarketCap": 7105449917.52,
           "mainFlow": 0,
@@ -2352,8 +2083,8 @@
         "name": "红太阳",
         "price": 4.71,
         "change": 10.05,
-        "amount": 498266784,
-        "turnover": 10.101494789123535,
+        "amount": 505202016,
+        "turnover": 10.23393726348877,
         "floatMarketCap": 5236389623.55,
         "boardCount": 1,
         "boardCountText": "首板 · 1板",
@@ -2361,10 +2092,10 @@
         "sourceInList": true
       },
       "board": {
-        "code": "BK0731",
+        "code": "",
         "name": "农化制品",
         "type": "industry",
-        "change": 0.12
+        "change": 0
       },
       "industry": "农化制品",
       "concepts": [
@@ -2382,8 +2113,8 @@
           "name": "美邦股份",
           "price": 16.89,
           "change": 10.03,
-          "amount": 54305774,
-          "turnover": 2.444446086883545,
+          "amount": 54729713,
+          "turnover": 2.4630110263824463,
           "marketCap": 0,
           "floatMarketCap": 2283528000,
           "mainFlow": 0,
@@ -2398,8 +2129,8 @@
           "name": "红太阳",
           "price": 4.71,
           "change": 10.05,
-          "amount": 498266784,
-          "turnover": 10.101494789123535,
+          "amount": 505202016,
+          "turnover": 10.23393726348877,
           "marketCap": 0,
           "floatMarketCap": 5236389623.55,
           "mainFlow": 0,
@@ -2413,40 +2144,40 @@
     }
   ],
   "dashboard": {
-    "generatedAt": "2026-12-01T04:56:44.741Z",
+    "generatedAt": "2026-12-01T05:02:03.576Z",
     "asOf": "11:40",
     "session": "midday",
     "state": "退潮",
     "tone": "risk",
     "headline": "退潮：汽车零部相对较强，但需观察突破股是否继续增加",
-    "composite": 40,
+    "composite": 38,
     "dimensions": [
       {
         "key": "trend",
         "label": "趋势度",
-        "score": 32,
-        "value": "-1.84%",
+        "score": 30,
+        "value": "-1.96%",
         "detail": "四大指数平均涨跌"
       },
       {
         "key": "volume",
         "label": "量能度",
         "score": 33,
-        "value": "0.75倍",
+        "value": "0.76倍",
         "detail": "成交额相对20日均值"
       },
       {
         "key": "emotion",
         "label": "情绪度",
-        "score": 30,
-        "value": "33 涨停",
-        "detail": "跌停 9 · 炸板 31"
+        "score": 26,
+        "value": "29 涨停",
+        "detail": "跌停 7 · 炸板 34"
       },
       {
         "key": "rotation",
         "label": "轮动度",
         "score": 73,
-        "value": "73%",
+        "value": "72%",
         "detail": "非前三板块涨停占比"
       }
     ],
@@ -2456,21 +2187,21 @@
       "confidence": "中低",
       "positionAdvice": "15%—30%",
       "riskLevel": "高",
-      "upCount": 1701,
-      "downCount": 4869,
-      "flatCount": 182,
-      "upRatio": 25.2,
-      "limitUps": 33,
-      "limitDowns": 9,
-      "brokenRate": 48.4,
-      "chainCount": 21,
-      "firstBoardCount": 33,
-      "chainRatio": 38.9,
+      "upCount": 1345,
+      "downCount": 5263,
+      "flatCount": 144,
+      "upRatio": 19.9,
+      "limitUps": 29,
+      "limitDowns": 7,
+      "brokenRate": 54,
+      "chainCount": 20,
+      "firstBoardCount": 31,
+      "chainRatio": 39.2,
       "maxBoard": 5,
       "previousLimitUps": 226,
-      "limitDelta": -193,
-      "limitDeltaPct": -85.4,
-      "turnoverRatio": 0.75
+      "limitDelta": -197,
+      "limitDeltaPct": -87.2,
+      "turnoverRatio": 0.76
     },
     "moneyEffect": [],
     "history": [
@@ -2506,7 +2237,7 @@
       },
       {
         "date": "2026-12-01",
-        "limitUps": 33,
+        "limitUps": 29,
         "verdict": "防守，等待情绪修复",
         "stance": "defensive"
       }
@@ -2524,31 +2255,31 @@
           "mode": "per-stock-20d-high",
           "method": "每只股票独立判断前20日最高收盘价突破",
           "total": 4,
-          "breakoutCount": 0,
-          "noBreakoutCount": 4,
-          "activeCount": 0,
-          "activePct": 0,
-          "newBreakoutsToday": 0,
-          "newBreakoutPct": 0,
-          "breakoutParticipationPct": 0,
+          "breakoutCount": 3,
+          "noBreakoutCount": 1,
+          "activeCount": 2,
+          "activePct": 66.7,
+          "newBreakoutsToday": 2,
+          "newBreakoutPct": 50,
+          "breakoutParticipationPct": 75,
           "ge100": 0,
           "ge50": 0,
           "ge30": 0,
           "ge20": 0,
-          "ge10": 0,
-          "positive": 0,
-          "negative": 0,
+          "ge10": 2,
+          "positive": 2,
+          "negative": 1,
           "ge50Pct": 0,
           "ge30Pct": 0,
           "ge20Pct": 0,
-          "ge10Pct": 0,
-          "positivePct": 0,
-          "downPct": 0,
-          "median": 0,
-          "average": 0,
-          "max": 0,
-          "stage": "少数抱团",
-          "tone": "neutral",
+          "ge10Pct": 66.7,
+          "positivePct": 66.7,
+          "downPct": 33.3,
+          "median": 10,
+          "average": 4.16,
+          "max": 10,
+          "stage": "突破后退潮",
+          "tone": "risk",
           "thresholds": [
             {
               "label": "≥50%",
@@ -2567,18 +2298,18 @@
             },
             {
               "label": "≥10%",
-              "count": 0,
-              "pct": 0
+              "count": 2,
+              "pct": 66.7
             },
             {
               "label": "上涨",
-              "count": 0,
-              "pct": 0
+              "count": 2,
+              "pct": 66.7
             },
             {
               "label": "下跌",
-              "count": 0,
-              "pct": 0
+              "count": 1,
+              "pct": 33.3
             }
           ],
           "buckets": [
@@ -2606,8 +2337,8 @@
             {
               "key": "10to20",
               "label": "10%—20%",
-              "count": 0,
-              "pct": 0,
+              "count": 2,
+              "pct": 66.7,
               "tone": "calm"
             },
             {
@@ -2620,128 +2351,64 @@
             {
               "key": "down",
               "label": "下跌",
-              "count": 0,
-              "pct": 0,
+              "count": 1,
+              "pct": 33.3,
               "tone": "down"
             }
           ],
-          "stockMoves": []
-        }
-      },
-      {
-        "type": "industry",
-        "name": "化学制药",
-        "change": 0,
-        "limitUps": 3,
-        "chain": 0,
-        "valid": 3,
-        "total": 3,
-        "breakoutStats": {
-          "mode": "per-stock-20d-high",
-          "method": "每只股票独立判断前20日最高收盘价突破",
-          "total": 3,
-          "breakoutCount": 0,
-          "noBreakoutCount": 3,
-          "activeCount": 0,
-          "activePct": 0,
-          "newBreakoutsToday": 0,
-          "newBreakoutPct": 0,
-          "breakoutParticipationPct": 0,
-          "ge100": 0,
-          "ge50": 0,
-          "ge30": 0,
-          "ge20": 0,
-          "ge10": 0,
-          "positive": 0,
-          "negative": 0,
-          "ge50Pct": 0,
-          "ge30Pct": 0,
-          "ge20Pct": 0,
-          "ge10Pct": 0,
-          "positivePct": 0,
-          "downPct": 0,
-          "median": 0,
-          "average": 0,
-          "max": 0,
-          "stage": "少数抱团",
-          "tone": "neutral",
-          "thresholds": [
+          "stockMoves": [
             {
-              "label": "≥50%",
-              "count": 0,
-              "pct": 0
+              "code": "603009",
+              "name": "北特科技",
+              "dayChange": 10,
+              "amount": 566107840,
+              "breakoutDate": "2026-12-01",
+              "breakoutDayChange": 10,
+              "breakout20High": 53.8,
+              "cumulative": 10,
+              "days": 1,
+              "drawdown": 0,
+              "breakoutClose": 54.65,
+              "currentClose": 54.65,
+              "active": true,
+              "breakoutToday": true,
+              "status": "新突破"
             },
             {
-              "label": "≥30%",
-              "count": 0,
-              "pct": 0
+              "code": "002265",
+              "name": "建设工业",
+              "dayChange": 10,
+              "amount": 358901136,
+              "breakoutDate": "2026-12-01",
+              "breakoutDayChange": 10,
+              "breakout20High": 22.05,
+              "cumulative": 10,
+              "days": 1,
+              "drawdown": 0,
+              "breakoutClose": 22.65,
+              "currentClose": 22.65,
+              "active": true,
+              "breakoutToday": true,
+              "status": "新突破"
             },
             {
-              "label": "≥20%",
-              "count": 0,
-              "pct": 0
-            },
-            {
-              "label": "≥10%",
-              "count": 0,
-              "pct": 0
-            },
-            {
-              "label": "上涨",
-              "count": 0,
-              "pct": 0
-            },
-            {
-              "label": "下跌",
-              "count": 0,
-              "pct": 0
+              "code": "603007",
+              "name": "顺景科技",
+              "dayChange": 9.97,
+              "amount": 420185760,
+              "breakoutDate": "2026-10-28",
+              "breakoutDayChange": 2.8,
+              "breakout20High": 4.71,
+              "cumulative": -7.53,
+              "days": 25,
+              "drawdown": -10.04,
+              "breakoutClose": 4.78,
+              "currentClose": 4.3,
+              "active": false,
+              "breakoutToday": false,
+              "status": "跌回突破日收盘"
             }
-          ],
-          "buckets": [
-            {
-              "key": "ge50",
-              "label": "≥50%",
-              "count": 0,
-              "pct": 0,
-              "tone": "hot"
-            },
-            {
-              "key": "30to50",
-              "label": "30%—50%",
-              "count": 0,
-              "pct": 0,
-              "tone": "strong"
-            },
-            {
-              "key": "20to30",
-              "label": "20%—30%",
-              "count": 0,
-              "pct": 0,
-              "tone": "warm"
-            },
-            {
-              "key": "10to20",
-              "label": "10%—20%",
-              "count": 0,
-              "pct": 0,
-              "tone": "calm"
-            },
-            {
-              "key": "0to10",
-              "label": "0%—10%",
-              "count": 0,
-              "pct": 0,
-              "tone": "cool"
-            },
-            {
-              "key": "down",
-              "label": "下跌",
-              "count": 0,
-              "pct": 0,
-              "tone": "down"
-            }
-          ],
-          "stockMoves": []
+          ]
         }
       },
       {
@@ -2756,31 +2423,31 @@
           "mode": "per-stock-20d-high",
           "method": "每只股票独立判断前20日最高收盘价突破",
           "total": 2,
-          "breakoutCount": 0,
-          "noBreakoutCount": 2,
-          "activeCount": 0,
-          "activePct": 0,
-          "newBreakoutsToday": 0,
-          "newBreakoutPct": 0,
-          "breakoutParticipationPct": 0,
+          "breakoutCount": 2,
+          "noBreakoutCount": 0,
+          "activeCount": 2,
+          "activePct": 100,
+          "newBreakoutsToday": 1,
+          "newBreakoutPct": 50,
+          "breakoutParticipationPct": 100,
           "ge100": 0,
           "ge50": 0,
-          "ge30": 0,
-          "ge20": 0,
-          "ge10": 0,
-          "positive": 0,
+          "ge30": 1,
+          "ge20": 1,
+          "ge10": 2,
+          "positive": 2,
           "negative": 0,
           "ge50Pct": 0,
-          "ge30Pct": 0,
-          "ge20Pct": 0,
-          "ge10Pct": 0,
-          "positivePct": 0,
+          "ge30Pct": 50,
+          "ge20Pct": 50,
+          "ge10Pct": 100,
+          "positivePct": 100,
           "downPct": 0,
-          "median": 0,
-          "average": 0,
-          "max": 0,
-          "stage": "少数抱团",
-          "tone": "neutral",
+          "median": 23.11,
+          "average": 23.11,
+          "max": 36.21,
+          "stage": "涨幅透支",
+          "tone": "risk",
           "thresholds": [
             {
               "label": "≥50%",
@@ -2789,23 +2456,23 @@
             },
             {
               "label": "≥30%",
-              "count": 0,
-              "pct": 0
+              "count": 1,
+              "pct": 50
             },
             {
               "label": "≥20%",
-              "count": 0,
-              "pct": 0
+              "count": 1,
+              "pct": 50
             },
             {
               "label": "≥10%",
-              "count": 0,
-              "pct": 0
+              "count": 2,
+              "pct": 100
             },
             {
               "label": "上涨",
-              "count": 0,
-              "pct": 0
+              "count": 2,
+              "pct": 100
             },
             {
               "label": "下跌",
@@ -2824,8 +2491,8 @@
             {
               "key": "30to50",
               "label": "30%—50%",
-              "count": 0,
-              "pct": 0,
+              "count": 1,
+              "pct": 50,
               "tone": "strong"
             },
             {
@@ -2838,8 +2505,8 @@
             {
               "key": "10to20",
               "label": "10%—20%",
-              "count": 0,
-              "pct": 0,
+              "count": 1,
+              "pct": 50,
               "tone": "calm"
             },
             {
@@ -2857,14 +2524,48 @@
               "tone": "down"
             }
           ],
-          "stockMoves": []
+          "stockMoves": [
+            {
+              "code": "300563",
+              "name": "神宇股份",
+              "dayChange": 20,
+              "amount": 549277424,
+              "breakoutDate": "2026-11-30",
+              "breakoutDayChange": 13.51,
+              "breakout20High": 20.46,
+              "cumulative": 36.21,
+              "days": 2,
+              "drawdown": 0,
+              "breakoutClose": 20.5,
+              "currentClose": 24.6,
+              "active": true,
+              "breakoutToday": false,
+              "status": "主升段"
+            },
+            {
+              "code": "002281",
+              "name": "光迅科技",
+              "dayChange": 10,
+              "amount": 3497689632,
+              "breakoutDate": "2026-12-01",
+              "breakoutDayChange": 10,
+              "breakout20High": 103.56,
+              "cumulative": 10,
+              "days": 1,
+              "drawdown": 0,
+              "breakoutClose": 105.34,
+              "currentClose": 105.34,
+              "active": true,
+              "breakoutToday": true,
+              "status": "新突破"
+            }
+          ]
         }
       },
       {
         "type": "industry",
         "name": "饮料乳品",
-        "code": "BK1282",
-        "change": 0.58,
+        "change": 0,
         "limitUps": 2,
         "chain": 0,
         "valid": 2,
@@ -2873,31 +2574,31 @@
           "mode": "per-stock-20d-high",
           "method": "每只股票独立判断前20日最高收盘价突破",
           "total": 2,
-          "breakoutCount": 0,
-          "noBreakoutCount": 2,
-          "activeCount": 0,
-          "activePct": 0,
-          "newBreakoutsToday": 0,
-          "newBreakoutPct": 0,
-          "breakoutParticipationPct": 0,
+          "breakoutCount": 2,
+          "noBreakoutCount": 0,
+          "activeCount": 1,
+          "activePct": 50,
+          "newBreakoutsToday": 1,
+          "newBreakoutPct": 50,
+          "breakoutParticipationPct": 100,
           "ge100": 0,
           "ge50": 0,
           "ge30": 0,
           "ge20": 0,
           "ge10": 0,
-          "positive": 0,
+          "positive": 2,
           "negative": 0,
           "ge50Pct": 0,
           "ge30Pct": 0,
           "ge20Pct": 0,
           "ge10Pct": 0,
-          "positivePct": 0,
+          "positivePct": 100,
           "downPct": 0,
-          "median": 0,
-          "average": 0,
-          "max": 0,
-          "stage": "少数抱团",
-          "tone": "neutral",
+          "median": 6.76,
+          "average": 6.76,
+          "max": 9.99,
+          "stage": "扩散/主升",
+          "tone": "attack",
           "thresholds": [
             {
               "label": "≥50%",
@@ -2921,8 +2622,8 @@
             },
             {
               "label": "上涨",
-              "count": 0,
-              "pct": 0
+              "count": 2,
+              "pct": 100
             },
             {
               "label": "下跌",
@@ -2962,8 +2663,8 @@
             {
               "key": "0to10",
               "label": "0%—10%",
-              "count": 0,
-              "pct": 0,
+              "count": 2,
+              "pct": 100,
               "tone": "cool"
             },
             {
@@ -2974,14 +2675,48 @@
               "tone": "down"
             }
           ],
-          "stockMoves": []
+          "stockMoves": [
+            {
+              "code": "603711",
+              "name": "香飘飘",
+              "dayChange": 9.99,
+              "amount": 111641059,
+              "breakoutDate": "2026-12-01",
+              "breakoutDayChange": 9.99,
+              "breakout20High": 11.16,
+              "cumulative": 9.99,
+              "days": 1,
+              "drawdown": 0,
+              "breakoutClose": 11.23,
+              "currentClose": 11.23,
+              "active": true,
+              "breakoutToday": true,
+              "status": "新突破"
+            },
+            {
+              "code": "001318",
+              "name": "阳光乳业",
+              "dayChange": 10,
+              "amount": 495778192,
+              "breakoutDate": "2026-10-13",
+              "breakoutDayChange": 10.04,
+              "breakout20High": 13.43,
+              "cumulative": 3.53,
+              "days": 36,
+              "drawdown": -22.22,
+              "breakoutClose": 14.03,
+              "currentClose": 13.2,
+              "active": false,
+              "breakoutToday": false,
+              "status": "跌回突破日收盘"
+            }
+          ]
         }
       },
       {
         "type": "industry",
         "name": "农化制品",
-        "code": "BK0731",
-        "change": 0.12,
+        "change": 0,
         "limitUps": 2,
         "chain": 0,
         "valid": 2,
@@ -2990,147 +2725,31 @@
           "mode": "per-stock-20d-high",
           "method": "每只股票独立判断前20日最高收盘价突破",
           "total": 2,
-          "breakoutCount": 0,
-          "noBreakoutCount": 2,
-          "activeCount": 0,
-          "activePct": 0,
-          "newBreakoutsToday": 0,
-          "newBreakoutPct": 0,
-          "breakoutParticipationPct": 0,
-          "ge100": 0,
-          "ge50": 0,
-          "ge30": 0,
-          "ge20": 0,
-          "ge10": 0,
-          "positive": 0,
-          "negative": 0,
-          "ge50Pct": 0,
-          "ge30Pct": 0,
-          "ge20Pct": 0,
-          "ge10Pct": 0,
-          "positivePct": 0,
-          "downPct": 0,
-          "median": 0,
-          "average": 0,
-          "max": 0,
-          "stage": "少数抱团",
-          "tone": "neutral",
-          "thresholds": [
-            {
-              "label": "≥50%",
-              "count": 0,
-              "pct": 0
-            },
-            {
-              "label": "≥30%",
-              "count": 0,
-              "pct": 0
-            },
-            {
-              "label": "≥20%",
-              "count": 0,
-              "pct": 0
-            },
-            {
-              "label": "≥10%",
-              "count": 0,
-              "pct": 0
-            },
-            {
-              "label": "上涨",
-              "count": 0,
-              "pct": 0
-            },
-            {
-              "label": "下跌",
-              "count": 0,
-              "pct": 0
-            }
-          ],
-          "buckets": [
-            {
-              "key": "ge50",
-              "label": "≥50%",
-              "count": 0,
-              "pct": 0,
-              "tone": "hot"
-            },
-            {
-              "key": "30to50",
-              "label": "30%—50%",
-              "count": 0,
-              "pct": 0,
-              "tone": "strong"
-            },
-            {
-              "key": "20to30",
-              "label": "20%—30%",
-              "count": 0,
-              "pct": 0,
-              "tone": "warm"
-            },
-            {
-              "key": "10to20",
-              "label": "10%—20%",
-              "count": 0,
-              "pct": 0,
-              "tone": "calm"
-            },
-            {
-              "key": "0to10",
-              "label": "0%—10%",
-              "count": 0,
-              "pct": 0,
-              "tone": "cool"
-            },
-            {
-              "key": "down",
-              "label": "下跌",
-              "count": 0,
-              "pct": 0,
-              "tone": "down"
-            }
-          ],
-          "stockMoves": []
-        }
-      },
-      {
-        "type": "industry",
-        "name": "元件",
-        "change": 0,
-        "limitUps": 1,
-        "chain": 1,
-        "valid": 1,
-        "total": 1,
-        "breakoutStats": {
-          "mode": "per-stock-20d-high",
-          "method": "每只股票独立判断前20日最高收盘价突破",
-          "total": 1,
-          "breakoutCount": 0,
+          "breakoutCount": 1,
           "noBreakoutCount": 1,
           "activeCount": 0,
           "activePct": 0,
           "newBreakoutsToday": 0,
           "newBreakoutPct": 0,
-          "breakoutParticipationPct": 0,
+          "breakoutParticipationPct": 50,
           "ge100": 0,
           "ge50": 0,
           "ge30": 0,
           "ge20": 0,
           "ge10": 0,
           "positive": 0,
-          "negative": 0,
+          "negative": 1,
           "ge50Pct": 0,
           "ge30Pct": 0,
           "ge20Pct": 0,
           "ge10Pct": 0,
           "positivePct": 0,
-          "downPct": 0,
-          "median": 0,
-          "average": 0,
-          "max": 0,
-          "stage": "少数抱团",
-          "tone": "neutral",
+          "downPct": 100,
+          "median": -6.18,
+          "average": -6.18,
+          "max": -6.18,
+          "stage": "突破后退潮",
+          "tone": "risk",
           "thresholds": [
             {
               "label": "≥50%",
@@ -3159,8 +2778,8 @@
             },
             {
               "label": "下跌",
-              "count": 0,
-              "pct": 0
+              "count": 1,
+              "pct": 100
             }
           ],
           "buckets": [
@@ -3202,12 +2821,181 @@
             {
               "key": "down",
               "label": "下跌",
+              "count": 1,
+              "pct": 100,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": [
+            {
+              "code": "000525",
+              "name": "红太阳",
+              "dayChange": 10.05,
+              "amount": 505202016,
+              "breakoutDate": "2026-11-09",
+              "breakoutDayChange": 9.96,
+              "breakout20High": 5.02,
+              "cumulative": -6.18,
+              "days": 17,
+              "drawdown": -14.67,
+              "breakoutClose": 5.52,
+              "currentClose": 4.71,
+              "active": false,
+              "breakoutToday": false,
+              "status": "跌回突破日收盘"
+            }
+          ]
+        }
+      },
+      {
+        "type": "industry",
+        "name": "化学制药",
+        "change": 0,
+        "limitUps": 2,
+        "chain": 0,
+        "valid": 2,
+        "total": 2,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 2,
+          "breakoutCount": 2,
+          "noBreakoutCount": 0,
+          "activeCount": 2,
+          "activePct": 100,
+          "newBreakoutsToday": 2,
+          "newBreakoutPct": 100,
+          "breakoutParticipationPct": 100,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 1,
+          "ge10": 2,
+          "positive": 2,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 50,
+          "ge10Pct": 100,
+          "positivePct": 100,
+          "downPct": 0,
+          "median": 15.03,
+          "average": 15.03,
+          "max": 20.04,
+          "stage": "涨幅透支",
+          "tone": "risk",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 1,
+              "pct": 50
+            },
+            {
+              "label": "≥10%",
+              "count": 2,
+              "pct": 100
+            },
+            {
+              "label": "上涨",
+              "count": 2,
+              "pct": 100
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 1,
+              "pct": 50,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 1,
+              "pct": 50,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
               "count": 0,
               "pct": 0,
               "tone": "down"
             }
           ],
-          "stockMoves": []
+          "stockMoves": [
+            {
+              "code": "300381",
+              "name": "溢多利",
+              "dayChange": 20.04,
+              "amount": 199310786,
+              "breakoutDate": "2026-12-01",
+              "breakoutDayChange": 20.04,
+              "breakout20High": 5.48,
+              "cumulative": 20.04,
+              "days": 1,
+              "drawdown": 0,
+              "breakoutClose": 6.11,
+              "currentClose": 6.11,
+              "active": true,
+              "breakoutToday": true,
+              "status": "主升段"
+            },
+            {
+              "code": "605507",
+              "name": "国邦医药",
+              "dayChange": 10.02,
+              "amount": 292379232,
+              "breakoutDate": "2026-12-01",
+              "breakoutDayChange": 10.02,
+              "breakout20High": 15.83,
+              "cumulative": 10.02,
+              "days": 1,
+              "drawdown": 0,
+              "breakoutClose": 16.58,
+              "currentClose": 16.58,
+              "active": true,
+              "breakoutToday": true,
+              "status": "新突破"
+            }
+          ]
         }
       },
       {
@@ -3222,8 +3010,413 @@
           "mode": "per-stock-20d-high",
           "method": "每只股票独立判断前20日最高收盘价突破",
           "total": 1,
+          "breakoutCount": 1,
+          "noBreakoutCount": 0,
+          "activeCount": 1,
+          "activePct": 100,
+          "newBreakoutsToday": 0,
+          "newBreakoutPct": 0,
+          "breakoutParticipationPct": 100,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 1,
+          "ge10": 1,
+          "positive": 1,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 100,
+          "ge10Pct": 100,
+          "positivePct": 100,
+          "downPct": 0,
+          "median": 21.03,
+          "average": 21.03,
+          "max": 21.03,
+          "stage": "高潮后分化",
+          "tone": "risk",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 1,
+              "pct": 100
+            },
+            {
+              "label": "≥10%",
+              "count": 1,
+              "pct": 100
+            },
+            {
+              "label": "上涨",
+              "count": 1,
+              "pct": 100
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 1,
+              "pct": 100,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 0,
+              "pct": 0,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": [
+            {
+              "code": "002261",
+              "name": "拓维信息",
+              "dayChange": 10.01,
+              "amount": 1825521664,
+              "breakoutDate": "2026-11-30",
+              "breakoutDayChange": 10.02,
+              "breakout20High": 24.6,
+              "cumulative": 21.03,
+              "days": 2,
+              "drawdown": 0,
+              "breakoutClose": 25.37,
+              "currentClose": 27.91,
+              "active": true,
+              "breakoutToday": false,
+              "status": "主升段"
+            }
+          ]
+        }
+      },
+      {
+        "type": "industry",
+        "name": "休闲食品",
+        "change": 0,
+        "limitUps": 1,
+        "chain": 1,
+        "valid": 1,
+        "total": 1,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 1,
+          "breakoutCount": 1,
+          "noBreakoutCount": 0,
+          "activeCount": 1,
+          "activePct": 100,
+          "newBreakoutsToday": 0,
+          "newBreakoutPct": 0,
+          "breakoutParticipationPct": 100,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 1,
+          "ge10": 1,
+          "positive": 1,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 100,
+          "ge10Pct": 100,
+          "positivePct": 100,
+          "downPct": 0,
+          "median": 21,
+          "average": 21,
+          "max": 21,
+          "stage": "高潮后分化",
+          "tone": "risk",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 1,
+              "pct": 100
+            },
+            {
+              "label": "≥10%",
+              "count": 1,
+              "pct": 100
+            },
+            {
+              "label": "上涨",
+              "count": 1,
+              "pct": 100
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 1,
+              "pct": 100,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 0,
+              "pct": 0,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": [
+            {
+              "code": "000716",
+              "name": "黑芝麻",
+              "dayChange": 10,
+              "amount": 747195312,
+              "breakoutDate": "2026-11-30",
+              "breakoutDayChange": 10,
+              "breakout20High": 5.49,
+              "cumulative": 21,
+              "days": 2,
+              "drawdown": 0,
+              "breakoutClose": 5.5,
+              "currentClose": 6.05,
+              "active": true,
+              "breakoutToday": false,
+              "status": "主升段"
+            }
+          ]
+        }
+      },
+      {
+        "type": "industry",
+        "name": "饰品",
+        "change": 0,
+        "limitUps": 1,
+        "chain": 1,
+        "valid": 1,
+        "total": 1,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 1,
+          "breakoutCount": 1,
+          "noBreakoutCount": 0,
+          "activeCount": 1,
+          "activePct": 100,
+          "newBreakoutsToday": 1,
+          "newBreakoutPct": 100,
+          "breakoutParticipationPct": 100,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 0,
+          "ge10": 1,
+          "positive": 1,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 0,
+          "ge10Pct": 100,
+          "positivePct": 100,
+          "downPct": 0,
+          "median": 10.02,
+          "average": 10.02,
+          "max": 10.02,
+          "stage": "扩散/主升",
+          "tone": "attack",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥10%",
+              "count": 1,
+              "pct": 100
+            },
+            {
+              "label": "上涨",
+              "count": 1,
+              "pct": 100
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 0,
+              "pct": 0,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 1,
+              "pct": 100,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": [
+            {
+              "code": "000026",
+              "name": "飞亚达",
+              "dayChange": 10.02,
+              "amount": 235527816,
+              "breakoutDate": "2026-12-01",
+              "breakoutDayChange": 10.02,
+              "breakout20High": 24.61,
+              "cumulative": 10.02,
+              "days": 1,
+              "drawdown": 0,
+              "breakoutClose": 26.46,
+              "currentClose": 26.46,
+              "active": true,
+              "breakoutToday": true,
+              "status": "新突破"
+            }
+          ]
+        }
+      }
+    ],
+    "concepts": [
+      {
+        "type": "concept",
+        "name": "MLCC",
+        "code": "BK0890",
+        "change": 2.48,
+        "limitUps": 0,
+        "chain": 0,
+        "valid": 0,
+        "total": 0,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 0,
           "breakoutCount": 0,
-          "noBreakoutCount": 1,
+          "noBreakoutCount": 0,
           "activeCount": 0,
           "activePct": 0,
           "newBreakoutsToday": 0,
@@ -3327,19 +3520,371 @@
         }
       },
       {
-        "type": "industry",
-        "name": "休闲食品",
-        "change": 0,
-        "limitUps": 1,
-        "chain": 1,
-        "valid": 1,
-        "total": 1,
+        "type": "concept",
+        "name": "租售同权",
+        "code": "BK0822",
+        "change": 1.68,
+        "limitUps": 0,
+        "chain": 0,
+        "valid": 0,
+        "total": 0,
         "breakoutStats": {
           "mode": "per-stock-20d-high",
           "method": "每只股票独立判断前20日最高收盘价突破",
-          "total": 1,
+          "total": 0,
           "breakoutCount": 0,
-          "noBreakoutCount": 1,
+          "noBreakoutCount": 0,
+          "activeCount": 0,
+          "activePct": 0,
+          "newBreakoutsToday": 0,
+          "newBreakoutPct": 0,
+          "breakoutParticipationPct": 0,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 0,
+          "ge10": 0,
+          "positive": 0,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 0,
+          "ge10Pct": 0,
+          "positivePct": 0,
+          "downPct": 0,
+          "median": 0,
+          "average": 0,
+          "max": 0,
+          "stage": "少数抱团",
+          "tone": "neutral",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥10%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "上涨",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 0,
+              "pct": 0,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 0,
+              "pct": 0,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": []
+        }
+      },
+      {
+        "type": "concept",
+        "name": "被动元件概念",
+        "code": "BK0976",
+        "change": 1.43,
+        "limitUps": 0,
+        "chain": 0,
+        "valid": 0,
+        "total": 0,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 0,
+          "breakoutCount": 0,
+          "noBreakoutCount": 0,
+          "activeCount": 0,
+          "activePct": 0,
+          "newBreakoutsToday": 0,
+          "newBreakoutPct": 0,
+          "breakoutParticipationPct": 0,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 0,
+          "ge10": 0,
+          "positive": 0,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 0,
+          "ge10Pct": 0,
+          "positivePct": 0,
+          "downPct": 0,
+          "median": 0,
+          "average": 0,
+          "max": 0,
+          "stage": "少数抱团",
+          "tone": "neutral",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥10%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "上涨",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 0,
+              "pct": 0,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 0,
+              "pct": 0,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": []
+        }
+      },
+      {
+        "type": "concept",
+        "name": "REITs概念",
+        "code": "BK0992",
+        "change": 1.25,
+        "limitUps": 0,
+        "chain": 0,
+        "valid": 0,
+        "total": 0,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 0,
+          "breakoutCount": 0,
+          "noBreakoutCount": 0,
+          "activeCount": 0,
+          "activePct": 0,
+          "newBreakoutsToday": 0,
+          "newBreakoutPct": 0,
+          "breakoutParticipationPct": 0,
+          "ge100": 0,
+          "ge50": 0,
+          "ge30": 0,
+          "ge20": 0,
+          "ge10": 0,
+          "positive": 0,
+          "negative": 0,
+          "ge50Pct": 0,
+          "ge30Pct": 0,
+          "ge20Pct": 0,
+          "ge10Pct": 0,
+          "positivePct": 0,
+          "downPct": 0,
+          "median": 0,
+          "average": 0,
+          "max": 0,
+          "stage": "少数抱团",
+          "tone": "neutral",
+          "thresholds": [
+            {
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥30%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥20%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "≥10%",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "上涨",
+              "count": 0,
+              "pct": 0
+            },
+            {
+              "label": "下跌",
+              "count": 0,
+              "pct": 0
+            }
+          ],
+          "buckets": [
+            {
+              "key": "ge50",
+              "label": "≥50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "hot"
+            },
+            {
+              "key": "30to50",
+              "label": "30%—50%",
+              "count": 0,
+              "pct": 0,
+              "tone": "strong"
+            },
+            {
+              "key": "20to30",
+              "label": "20%—30%",
+              "count": 0,
+              "pct": 0,
+              "tone": "warm"
+            },
+            {
+              "key": "10to20",
+              "label": "10%—20%",
+              "count": 0,
+              "pct": 0,
+              "tone": "calm"
+            },
+            {
+              "key": "0to10",
+              "label": "0%—10%",
+              "count": 0,
+              "pct": 0,
+              "tone": "cool"
+            },
+            {
+              "key": "down",
+              "label": "下跌",
+              "count": 0,
+              "pct": 0,
+              "tone": "down"
+            }
+          ],
+          "stockMoves": []
+        }
+      },
+      {
+        "type": "concept",
+        "name": "农药兽药",
+        "code": "BK0730",
+        "change": 0.55,
+        "limitUps": 0,
+        "chain": 0,
+        "valid": 0,
+        "total": 0,
+        "breakoutStats": {
+          "mode": "per-stock-20d-high",
+          "method": "每只股票独立判断前20日最高收盘价突破",
+          "total": 0,
+          "breakoutCount": 0,
+          "noBreakoutCount": 0,
           "activeCount": 0,
           "activePct": 0,
           "newBreakoutsToday": 0,
@@ -3443,9 +3988,8 @@
         }
       }
     ],
-    "concepts": [],
     "judgment": {
-      "summary": "防守，等待情绪修复。重点看汽车零部、化学制药、通信设备的核心能否承接；若涨停数量继续下降，降低仓位。",
+      "summary": "防守，等待情绪修复。重点看汽车零部、通信设备、饮料乳品的核心能否承接；若涨停数量继续下降，降低仓位。",
       "keyPoint": "看核心高标是否开板",
       "mainRisk": "数据来自公开接口，接口异常时可能延迟",
       "disclaimer": "云端规则报告仅用于行情复盘，不构成投资建议。"
