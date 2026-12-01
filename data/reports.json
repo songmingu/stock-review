@@ -1,0 +1,1911 @@
+{
+  "updatedAt": "2026-12-01T04:46:42.260Z",
+  "reports": [
+    {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "weekday": "Tue",
+      "title": "A股盘中情报",
+      "session": "midday",
+      "asOf": "11:40",
+      "verdict": "防守，等待情绪修复",
+      "stance": "defensive",
+      "summary": "上午上涨1701家、下跌4869家，涨停33只、跌停9只，最高连板5板。防守，等待情绪修复，优先观察汽车零部、化学制药、通信设备的核心承接。",
+      "indices": [
+        {
+          "name": "上证指数",
+          "value": 3651.21,
+          "change": -0.63
+        },
+        {
+          "name": "深证成指",
+          "value": 11021.22,
+          "change": -1.19
+        },
+        {
+          "name": "创业板指",
+          "value": 2484.04,
+          "change": -2.29
+        },
+        {
+          "name": "科创50",
+          "value": 1375.87,
+          "change": -3.24
+        }
+      ],
+      "metrics": [
+        {
+          "label": "两市成交额",
+          "value": "16413.70亿",
+          "note": "约为近20日均值的1倍"
+        },
+        {
+          "label": "涨跌家数",
+          "value": "1701 / 4869",
+          "note": "另有182家平盘"
+        },
+        {
+          "label": "涨停 / 跌停",
+          "value": "33 / 9",
+          "note": "东方财富涨停池与跌停池口径"
+        },
+        {
+          "label": "炸板率",
+          "value": "约48.4%",
+          "note": "31家炸板"
+        },
+        {
+          "label": "最高连板",
+          "value": "5板",
+          "note": "按涨停池口径"
+        },
+        {
+          "label": "连板 / 首板",
+          "value": "13 / 20",
+          "note": "连板数量优先排序"
+        }
+      ],
+      "hotspots": [
+        {
+          "rank": "01",
+          "name": "汽车零部",
+          "tone": "strong",
+          "summary": "汽车零部方向涨停4只，连板3只，是当前较强的板块之一。",
+          "catalyst": "基于公开行情和涨停结构判断，消息面需另行核实。",
+          "risk": "高位分歧时后排容易先掉队。"
+        },
+        {
+          "rank": "02",
+          "name": "化学制药",
+          "tone": "medium",
+          "summary": "化学制药方向涨停3只，连板0只，是当前较强的板块之一。",
+          "catalyst": "基于公开行情和涨停结构判断，消息面需另行核实。",
+          "risk": "高位分歧时后排容易先掉队。"
+        },
+        {
+          "rank": "03",
+          "name": "通信设备",
+          "tone": "medium",
+          "summary": "通信设备方向涨停2只，连板1只，是当前较强的板块之一。",
+          "catalyst": "基于公开行情和涨停结构判断，消息面需另行核实。",
+          "risk": "高位分歧时后排容易先掉队。"
+        }
+      ],
+      "weakness": [
+        {
+          "name": "高位后排",
+          "text": "指数和涨停结构转弱时，第一批掉队的通常是缺少成交额和辨识度的跟风股。"
+        },
+        {
+          "name": "炸板股",
+          "text": "当前炸板31家，追高容错率下降。"
+        },
+        {
+          "name": "财务异常股",
+          "text": "已从涨停梯队和突破统计中剔除。"
+        }
+      ],
+      "watchlist": [
+        {
+          "tickers": [
+            null
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "跌破09:25:00附近涨停后的关键承接位"
+        },
+        {
+          "tickers": [
+            null
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "跌破09:25:00附近涨停后的关键承接位"
+        },
+        {
+          "tickers": [
+            null
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "跌破09:25:00附近涨停后的关键承接位"
+        },
+        {
+          "tickers": [
+            null
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "跌破09:25:02附近涨停后的关键承接位"
+        },
+        {
+          "tickers": [
+            null
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "跌破09:25:02附近涨停后的关键承接位"
+        }
+      ],
+      "institutions": "云端规则报告仅使用公开行情，不推断未公开机构行为。",
+      "hotMoney": "连板高度5板，资金偏好汽车零部。",
+      "risks": [
+        "数据来自公开接口，接口异常时可能延迟",
+        "高标分歧时波动放大",
+        "本报告为规则化情景判断，不构成投资建议"
+      ],
+      "sources": [
+        {
+          "label": "东方财富 · 上证指数",
+          "url": "https://quote.eastmoney.com/zs000001.html"
+        },
+        {
+          "label": "东方财富 · 涨停板行情",
+          "url": "https://quote.eastmoney.com/center/gridlist.html#limit_up_pool"
+        },
+        {
+          "label": "腾讯证券 · 个股K线",
+          "url": "https://gu.qq.com/"
+        }
+      ],
+      "nextSessionDate": "下个交易日",
+      "outlook": {
+        "model": "四度轮动 · 云端版",
+        "summary": "防守，等待情绪修复。重点看汽车零部、化学制药、通信设备的核心能否承接；若涨停数量继续下降，降低仓位。",
+        "confidence": "中低",
+        "positionAdvice": "15%—30%",
+        "riskLevel": "高",
+        "probabilities": [
+          {
+            "label": "强势延续",
+            "weight": 25,
+            "tone": "attack"
+          },
+          {
+            "label": "震荡分化",
+            "weight": 40,
+            "tone": "neutral"
+          },
+          {
+            "label": "继续退潮",
+            "weight": 25,
+            "tone": "risk"
+          },
+          {
+            "label": "全面转强",
+            "weight": 5,
+            "tone": "attack"
+          }
+        ],
+        "sectors": [
+          {
+            "name": "汽车零部",
+            "score": 80,
+            "tone": "strong",
+            "view": "第一观察",
+            "action": "只看核心和成交额靠前个股",
+            "risk": "高位分歧风险",
+            "factors": {
+              "strength": 75,
+              "volume": 70,
+              "structure": 68,
+              "catalyst": 66,
+              "safety": 45
+            }
+          },
+          {
+            "name": "化学制药",
+            "score": 74,
+            "tone": "medium",
+            "view": "分支观察",
+            "action": "只看核心和成交额靠前个股",
+            "risk": "高位分歧风险",
+            "factors": {
+              "strength": 70,
+              "volume": 67,
+              "structure": 64,
+              "catalyst": 66,
+              "safety": 45
+            }
+          },
+          {
+            "name": "通信设备",
+            "score": 68,
+            "tone": "medium",
+            "view": "分支观察",
+            "action": "只看核心和成交额靠前个股",
+            "risk": "高位分歧风险",
+            "factors": {
+              "strength": 65,
+              "volume": 64,
+              "structure": 60,
+              "catalyst": 66,
+              "safety": 45
+            }
+          }
+        ],
+        "stocks": [
+          {
+            "sector": "计算机设",
+            "score": 80,
+            "priority": "第一观察",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 75,
+              "momentum": 80,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "sector": "软件开发",
+            "score": 76,
+            "priority": "第2观察",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 72,
+              "momentum": 76,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "sector": "专业服务",
+            "score": 72,
+            "priority": "第3观察",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 69,
+              "momentum": 72,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "sector": "服装家纺",
+            "score": 68,
+            "priority": "第4观察",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 66,
+              "momentum": 68,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "sector": "化学制品",
+            "score": 64,
+            "priority": "第5观察",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 63,
+              "momentum": 64,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          }
+        ],
+        "scenarios": [
+          {
+            "name": "强势延续",
+            "condition": "核心封板稳定且涨停数量增加",
+            "plan": "只做核心，不追后排"
+          },
+          {
+            "name": "震荡分化",
+            "condition": "指数横盘但涨停数量减少",
+            "plan": "降低仓位，等待收盘确认"
+          },
+          {
+            "name": "继续退潮",
+            "condition": "高标开板、跌停增加",
+            "plan": "防守，暂停接力"
+          }
+        ],
+        "checklist": [
+          "看核心高标是否开板",
+          "看涨停数量是否回升",
+          "看成交额是否继续放大",
+          "看跌停和炸板是否增加",
+          "看热点板块是否仍有涨停助攻"
+        ],
+        "scorecard": {
+          "sampleSize": 0,
+          "hitRate": null,
+          "avgNextDayReturn": null,
+          "note": "云端首版样本不足，不展示胜率。"
+        },
+        "disclaimer": "云端规则报告仅用于行情复盘，不构成投资建议。"
+      }
+    },
+    {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "weekday": "周一",
+      "title": "A股收盘情报",
+      "verdict": "进攻，但防高位分歧",
+      "stance": "attack",
+      "summary": "两市延续放量上攻，科技成长继续占优，但涨停数从上周五的417只降到226只，说明市场从全面普涨转入核心抱团与去弱留强。下一交易日先看半导体和华为算力的核心承接，不再按普涨思路追后排。",
+      "indices": [
+        {
+          "name": "上证指数",
+          "value": 3674.49,
+          "change": 1.89
+        },
+        {
+          "name": "深证成指",
+          "value": 11153.74,
+          "change": 3.14
+        },
+        {
+          "name": "创业板指",
+          "value": 2542.18,
+          "change": 4.02
+        },
+        {
+          "name": "科创50",
+          "value": 1422,
+          "change": 5.63
+        }
+      ],
+      "metrics": [
+        {
+          "label": "两市成交额",
+          "value": "2.32万亿",
+          "note": "约为近20日均值的1.43倍"
+        },
+        {
+          "label": "涨跌家数",
+          "value": "4643 / 547",
+          "note": "东方财富指数涨跌家数口径，另有108家平盘"
+        },
+        {
+          "label": "涨停 / 跌停",
+          "value": "226 / 0",
+          "note": "东方财富涨停池与跌停池口径"
+        },
+        {
+          "label": "炸板率",
+          "value": "约13.1%",
+          "note": "34家炸板，封板率约86.9%"
+        },
+        {
+          "label": "最高连板",
+          "value": "5板",
+          "note": "全筑股份、天圣制药；均未通过财务过滤"
+        },
+        {
+          "label": "连板 / 首板",
+          "value": "146 / 80",
+          "note": "连板占比提高，资金更集中在核心辨识度"
+        }
+      ],
+      "hotspots": [
+        {
+          "rank": "01",
+          "name": "半导体设备 / 材料 / 先进封装 / HBM",
+          "tone": "strong",
+          "summary": "半导体行业14只涨停且全部为连板，板块成交额约646.6亿元；半导体设备、HBM、光刻机、集成电路封测居概念涨幅前列。",
+          "catalyst": "东方财富概念榜显示HBM、光刻机、半导体设备等科技概念强势；消息面催化未单独核实，操作以盘面和承接为准。",
+          "risk": "连续加速后，次日最怕一致高开和核心炸板；后排跟风不适合追。"
+        },
+        {
+          "rank": "02",
+          "name": "华为算力 / AI应用 / 信创",
+          "tone": "strong",
+          "summary": "IT服务12只涨停且全部连板，软件开发8只、计算机设备9只、通信设备11只；证通电子4板，拓维信息等3板，润和软件2板20cm。",
+          "catalyst": "公开龙虎榜净买入前列集中在润和软件、拓维信息、烽火通信；华为算力、鸿蒙、AI应用形成资金联动。",
+          "risk": "分支很多、扩散过快，次日要收缩到有成交额和板块地位的核心。"
+        },
+        {
+          "rank": "03",
+          "name": "机器人 / 自动化 / 汽车零部件",
+          "tone": "medium",
+          "summary": "通用设备22只涨停、汽车零部件21只、自动化设备11只，机器人概念和机器人执行器涨幅居前；但板块最高仅2板，当前更像宽扩散。",
+          "catalyst": "机器人产业链的涨停家数和成交额同时靠前，属于科技主线的横向延伸。",
+          "risk": "高度不足，若半导体和算力分歧，机器人也可能从扩散转为一日游。"
+        }
+      ],
+      "weakness": [
+        {
+          "name": "高位5板",
+          "text": "全筑股份、天圣制药虽为最高空间，但最新报告亏损，已在网站财务过滤中剔除，只作为情绪温度计。"
+        },
+        {
+          "name": "晚板与后排",
+          "text": "226只涨停意味着跟风很多；次日没有板块地位、成交额不足或尾盘才封板的个股更容易被淘汰。"
+        },
+        {
+          "name": "防守权重",
+          "text": "风险偏好仍偏科技成长，防守方向暂不作为主攻，等待科技主线出现像样分歧后再观察。"
+        }
+      ],
+      "watchlist": [
+        {
+          "name": "华为算力核心",
+          "tickers": [
+            "证通电子"
+          ],
+          "trigger": "竞价不过度一致，开盘后回踩分时均线仍能承接并带动板块",
+          "invalidation": "高开低走、放量跌破分时均线或板块核心同步走弱"
+        },
+        {
+          "name": "先进封装 / 半导体材料",
+          "tickers": [
+            "三佳科技"
+          ],
+          "trigger": "半导体设备与HBM继续强，个股换手后维持在均价线上方",
+          "invalidation": "板块高开低走，或个股跌破前一交易日涨停价"
+        },
+        {
+          "name": "华为昇腾 / AI应用",
+          "tickers": [
+            "拓维信息"
+          ],
+          "trigger": "软件服务继续扩散，龙虎榜资金沉淀后承接不弱",
+          "invalidation": "放量滞涨、跌破前收或板块涨停家数快速减少"
+        },
+        {
+          "name": "PCB / 元件",
+          "tickers": [
+            "骏亚科技"
+          ],
+          "trigger": "元件方向保持强势，个股分歧后重新站回分时均线",
+          "invalidation": "板块补涨结束或个股炸板后不能回封"
+        },
+        {
+          "name": "鸿蒙 / 华为生态",
+          "tickers": [
+            "润和软件"
+          ],
+          "trigger": "20cm核心分歧后有承接，成交额继续保持板块前列",
+          "invalidation": "换手过大且跌破前收，或板块只剩个别股逆势"
+        }
+      ],
+      "institutions": "公开龙虎榜净买入前列为润和软件约6.66亿元、拓维信息约6.12亿元、烽火通信约4.05亿元。这里只能确认大额公开席位净买入，不能等同于纯机构建仓；ETF和两融明细本次未获取，因此不作为今日判断依据。",
+      "hotMoney": "连板高度集中在科技：证通电子4板，拓维信息、三佳科技、骏亚科技等3板，润和软件2板20cm。5板高标财务不过关，游资参考价值主要在情绪温度，不在基本面。",
+      "risks": [
+        "两日连续放量上攻后，科技核心若一致高开，追高容易买在短线情绪高点",
+        "涨停数已从417只降到226只，若继续快速下降，说明赚钱效应在收缩",
+        "5板高标均被财务过滤，若断板可能压制整个高位接力情绪",
+        "成交额若跌回1.8万亿以下，科技主线的承接力会明显下降",
+        "公告减持、业绩异常和监管风险需在开盘前逐只复核"
+      ],
+      "sources": [
+        {
+          "label": "东方财富 · 上证指数行情",
+          "url": "https://quote.eastmoney.com/zs000001.html"
+        },
+        {
+          "label": "东方财富 · 涨停板行情",
+          "url": "https://quote.eastmoney.com/center/gridlist.html#limit_up_pool"
+        },
+        {
+          "label": "东方财富 · 行业板块",
+          "url": "https://quote.eastmoney.com/center/boardlist.html#industry_board"
+        },
+        {
+          "label": "东方财富 · 龙虎榜",
+          "url": "https://data.eastmoney.com/stock/tradedetail.html"
+        },
+        {
+          "label": "东方财富 · 业绩报表",
+          "url": "https://data.eastmoney.com/bbsj/yjbb/"
+        }
+      ],
+      "nextSessionDate": "2026-12-01",
+      "outlook": {
+        "model": "四度轮动 v2",
+        "summary": "市场仍处于进攻段，但已经进入强主线内部的淘汰赛。优先看半导体和华为算力核心，等分歧后的承接，不在一致高开时追后排；若核心断板、涨停数继续下降，再主动降仓。",
+        "confidence": "中",
+        "positionAdvice": "30%—50%，单票不超过总资金15%",
+        "riskLevel": "中高",
+        "probabilities": [
+          {
+            "label": "科技主线继续强，核心晋级",
+            "weight": 45,
+            "tone": "attack"
+          },
+          {
+            "label": "高位分歧，指数震荡",
+            "weight": 35,
+            "tone": "neutral"
+          },
+          {
+            "label": "低位补涨扩散，主线横盘",
+            "weight": 15,
+            "tone": "attack"
+          },
+          {
+            "label": "高位集体退潮",
+            "weight": 5,
+            "tone": "risk"
+          }
+        ],
+        "sectors": [
+          {
+            "name": "半导体设备 / 先进封装 / HBM",
+            "score": 87,
+            "tone": "strong",
+            "view": "第一主线",
+            "action": "优先看三佳科技等核心分歧后的承接，不追后排一致高开",
+            "risk": "连续加速后的高位分歧",
+            "factors": {
+              "strength": 96,
+              "volume": 92,
+              "structure": 88,
+              "catalyst": 86,
+              "safety": 42
+            }
+          },
+          {
+            "name": "华为算力 / AI应用 / 信创",
+            "score": 85,
+            "tone": "strong",
+            "view": "第二主线",
+            "action": "看证通电子、拓维信息、润和软件的轮动与承接，只做板块核心",
+            "risk": "分支过多导致资金分散",
+            "factors": {
+              "strength": 93,
+              "volume": 90,
+              "structure": 86,
+              "catalyst": 88,
+              "safety": 44
+            }
+          },
+          {
+            "name": "机器人 / 自动化 / 汽车零部件",
+            "score": 76,
+            "tone": "medium",
+            "view": "扩散方向",
+            "action": "只观察2板以上、成交额靠前的辨识度个股，不做无地位首板",
+            "risk": "高度不足，容易一日游",
+            "factors": {
+              "strength": 82,
+              "volume": 84,
+              "structure": 68,
+              "catalyst": 76,
+              "safety": 52
+            }
+          },
+          {
+            "name": "高位情绪板",
+            "score": 48,
+            "tone": "risk",
+            "view": "只做温度计",
+            "action": "全筑股份、天圣制药不进入可操作池；断板时视为风险信号",
+            "risk": "财务过滤未通过，纯情绪波动大",
+            "factors": {
+              "strength": 70,
+              "volume": 55,
+              "structure": 62,
+              "catalyst": 35,
+              "safety": 18
+            }
+          }
+        ],
+        "stocks": [
+          {
+            "name": "证通电子",
+            "code": "002197",
+            "sector": "计算机设备 / 华为概念",
+            "score": 88,
+            "priority": "第一优先",
+            "setup": "4板 + 华为算力核心，09:25:00首次涨停",
+            "trigger": "竞价不过度一致；开盘回踩分时均线后仍有主动买盘，并带动板块",
+            "invalidation": "高开低走、放量跌破分时均线或核心股集体转弱",
+            "risk": "高位连板，换手很低，一旦开板波动会放大",
+            "factors": {
+              "sector": 94,
+              "momentum": 94,
+              "volume": 68,
+              "catalyst": 90,
+              "riskControl": 42
+            }
+          },
+          {
+            "name": "三佳科技",
+            "code": "600520",
+            "sector": "半导体 / 先进封装",
+            "score": 84,
+            "priority": "第二优先",
+            "setup": "3板 + 先进封装，09:25:00首次涨停",
+            "trigger": "半导体设备/HBM继续强，分歧后重新站稳分时均线",
+            "invalidation": "板块高开低走或跌破前一交易日涨停价",
+            "risk": "筹码一致度高，后排半导体先分歧时会被带动",
+            "factors": {
+              "sector": 92,
+              "momentum": 88,
+              "volume": 74,
+              "catalyst": 86,
+              "riskControl": 48
+            }
+          },
+          {
+            "name": "拓维信息",
+            "code": "002261",
+            "sector": "软件开发 / 华为昇腾",
+            "score": 82,
+            "priority": "第三优先",
+            "setup": "3板 + 华为昇腾，09:25:00首次涨停，龙虎榜净买入约6.12亿元",
+            "trigger": "软件和AI应用继续扩散，成交额保持板块前列且回踩有承接",
+            "invalidation": "放量滞涨、跌破前收或IT服务涨停家数明显减少",
+            "risk": "大市值高换手题材股，分歧时振幅较大",
+            "factors": {
+              "sector": 90,
+              "momentum": 86,
+              "volume": 82,
+              "catalyst": 88,
+              "riskControl": 46
+            }
+          },
+          {
+            "name": "骏亚科技",
+            "code": "603386",
+            "sector": "元件 / PCB / 人形机器人",
+            "score": 78,
+            "priority": "第四优先",
+            "setup": "3板 + PCB，09:30:03首次涨停",
+            "trigger": "元件和PCB保持强势，个股分歧后重新回封",
+            "invalidation": "炸板后不能回封或板块补涨结束",
+            "risk": "扩散方向，板块地位不是第一核心",
+            "factors": {
+              "sector": 82,
+              "momentum": 80,
+              "volume": 76,
+              "catalyst": 80,
+              "riskControl": 50
+            }
+          },
+          {
+            "name": "润和软件",
+            "code": "300339",
+            "sector": "IT服务 / 鸿蒙 / AI应用",
+            "score": 76,
+            "priority": "分歧观察",
+            "setup": "2板20cm，11:13:30首次涨停，龙虎榜净买入约6.66亿元",
+            "trigger": "高位放量分歧后仍有承接，且鸿蒙/华为生态不是单独逆势",
+            "invalidation": "换手继续放大却跌破前收，或板块只剩个股表演",
+            "risk": "成交额约52.8亿元、换手约16.7%，波动和兑现风险最高",
+            "factors": {
+              "sector": 88,
+              "momentum": 84,
+              "volume": 90,
+              "catalyst": 86,
+              "riskControl": 30
+            }
+          }
+        ],
+        "scenarios": [
+          {
+            "name": "强延续剧本",
+            "condition": "半导体和华为算力核心高开后有承接，成交额维持2万亿以上",
+            "plan": "只在核心回踩确认后参与，不追后排一致高开"
+          },
+          {
+            "name": "分歧剧本",
+            "condition": "核心高开低走，涨停数继续降到150只附近",
+            "plan": "降低仓位，等待核心换手完成后再看，不接弱转弱"
+          },
+          {
+            "name": "退潮剧本",
+            "condition": "5板高标断板、跌停增加且成交额跌破1.8万亿",
+            "plan": "防守，暂停高位接力，保住已有利润"
+          }
+        ],
+        "checklist": [
+          "9:25看证通电子、三佳科技、拓维信息的竞价是否过度一致",
+          "9:30—10:00看核心股回踩分时均线后是否有主动承接",
+          "10:00前看半导体、华为算力、机器人三个方向的涨停扩散",
+          "两市成交额能否维持在2万亿附近，若快速缩量则降低预期",
+          "5板高标是否断板、跌停家数是否增加，出现两项恶化先降仓"
+        ],
+        "scorecard": {
+          "sampleSize": 0,
+          "hitRate": null,
+          "avgNextDayReturn": null,
+          "note": "模型样本不足，暂不展示胜率；个股分数只代表观察优先级，不代表上涨概率。"
+        },
+        "disclaimer": "以上是公开行情复盘和条件化情景推演，不是投资建议，也不承诺任何股票上涨。实际交易必须结合公告、开盘承接、成交额和个人风险承受能力。"
+      },
+      "session": "close",
+      "asOf": "16:00"
+    },
+    {
+      "id": "2026-11-27",
+      "date": "2026-11-27",
+      "weekday": "周五",
+      "title": "A股收盘情报",
+      "verdict": "进攻",
+      "stance": "attack",
+      "summary": "三大指数午后放量井喷，科技成长全面扩散，成交额重回2万亿，涨停数量超过400只。今天不是普通反弹，而是政策预期、宽基承接和科技产业催化共同形成的风险偏好修复；但单日涨幅过大，下一交易日重点防高位分歧。",
+      "indices": [
+        {
+          "name": "上证指数",
+          "value": 3606.49,
+          "change": 3.73
+        },
+        {
+          "name": "深证成指",
+          "value": 10814.02,
+          "change": 7.24
+        },
+        {
+          "name": "创业板指",
+          "value": 2443.96,
+          "change": 11.61
+        },
+        {
+          "name": "科创50",
+          "value": 1346.25,
+          "change": 15.07
+        }
+      ],
+      "metrics": [
+        {
+          "label": "两市成交额",
+          "value": "2.00万亿",
+          "note": "较20日均值约1.23倍"
+        },
+        {
+          "label": "涨跌家数",
+          "value": "5099 / 182",
+          "note": "沪深指数口径"
+        },
+        {
+          "label": "涨停 / 跌停",
+          "value": "417 / 0",
+          "note": "东方财富涨停池口径"
+        },
+        {
+          "label": "炸板率",
+          "value": "约9%",
+          "note": "42家炸板"
+        },
+        {
+          "label": "最高连板",
+          "value": "6板",
+          "note": "克来机电"
+        },
+        {
+          "label": "市场状态",
+          "value": "放量总攻",
+          "note": "科技成长全面扩散"
+        }
+      ],
+      "hotspots": [
+        {
+          "rank": "01",
+          "name": "半导体 / 先进封装 / 国产芯片",
+          "tone": "strong",
+          "summary": "半导体方向出现64只涨停，先进封装、HBM、光刻机、晶圆代工和国产芯片全面扩散，是今天最强主线。",
+          "catalyst": "广东省算力“十五五”规划、国产算力芯片替代、海外代工涨价和HBM产业催化",
+          "risk": "单日涨幅过大，次日容易出现高位分歧和获利盘兑现。"
+        },
+        {
+          "rank": "02",
+          "name": "华为算力 / AI算力 / CPO",
+          "tone": "strong",
+          "summary": "IT服务34只涨停、通信设备21只涨停，证通电子、常山北明等华为算力方向成为资金核心，CPO和AI算力同步爆发。",
+          "catalyst": "国常会稳市预期、算力基础设施规划和华为链催化",
+          "risk": "板块内部涨停数量过多，后排辨识度会快速下降。"
+        },
+        {
+          "rank": "03",
+          "name": "PCB / 元件 / 人形机器人",
+          "tone": "medium",
+          "summary": "元件21只涨停，PCB、消费电子和人形机器人跟随科技成长扩散，属于主线的横向延伸。",
+          "catalyst": "AI硬件需求、算力资本开支和机器人产业催化",
+          "risk": "扩散过快后，次日更可能看核心承接而不是全面普涨。"
+        }
+      ],
+      "weakness": [
+        {
+          "name": "煤炭 / 银行 / 电信",
+          "text": "防守型权重在风险偏好提升时相对走弱。"
+        },
+        {
+          "name": "水产 / 石油",
+          "text": "旧周期与事件方向资金流出。"
+        },
+        {
+          "name": "高位旧题材",
+          "text": "涨幅过大或缺少业绩支撑的旧题材容易被新主线抽血。"
+        }
+      ],
+      "watchlist": [
+        {
+          "name": "华为算力核心",
+          "tickers": [
+            "证通电子"
+          ],
+          "trigger": "高开后分时承接强，板块继续扩散",
+          "invalidation": "高开低走或跌破前一日涨停价"
+        },
+        {
+          "name": "机器人 / 低位连板",
+          "tickers": [
+            "宏达高科"
+          ],
+          "trigger": "机器人概念继续走强，换手后回封",
+          "invalidation": "炸板或跌破前一日收盘"
+        },
+        {
+          "name": "半导体材料",
+          "tickers": [
+            "鹿山新材",
+            "三佳科技"
+          ],
+          "trigger": "半导体主线继续强，个股保持换手",
+          "invalidation": "板块高潮后分歧或跌破前收"
+        },
+        {
+          "name": "PCB / 元件",
+          "tickers": [
+            "骏亚科技",
+            "崇达技术"
+          ],
+          "trigger": "PCB方向继续获得资金，核心股不破分时均线",
+          "invalidation": "板块补涨结束或跌破前一日低点"
+        },
+        {
+          "name": "通信 / 华为概念",
+          "tickers": [
+            "中嘉博创"
+          ],
+          "trigger": "通信服务继续强于指数，核心股承接",
+          "invalidation": "开盘弱于板块或跌破前收"
+        }
+      ],
+      "institutions": "政策稳市预期和科技产业催化共同抬升风险偏好，成交额重回2万亿是积极信号；但单日爆发后，机构更关注订单、算力资本开支和业绩兑现，不会把一天的涨幅直接当成长期趋势。",
+      "hotMoney": "今天是典型的科技总攻日，半导体、华为算力、CPO和PCB全面扩散，连板高度升至6板。但涨停数量太多，次日一定进入淘汰赛，只做核心和换手充分的标的，不追后排。",
+      "risks": [
+        "单日涨幅过大，次日高位科技股分歧",
+        "涨停数量过多导致资金无法持续覆盖所有方向",
+        "高位连板股断板和监管风险",
+        "成交额如果快速回落，修复持续性会下降"
+      ],
+      "sources": [
+        {
+          "label": "东方财富 · 上证指数",
+          "url": "https://quote.eastmoney.com/zs000001.html"
+        },
+        {
+          "label": "东方财富 · 深证成指",
+          "url": "https://quote.eastmoney.com/zs399001.html"
+        },
+        {
+          "label": "21经济网 · 11月27日收评",
+          "url": "https://www.21jingji.com/article/20261127/herald/afb3f75846acab8444b686dc69b0fabe.html"
+        },
+        {
+          "label": "财联社 · 11月27日焦点复盘",
+          "url": "https://news.qq.com/rain/a/20261127A0D1SL00"
+        }
+      ],
+      "nextSessionDate": "2026-11-30",
+      "outlook": {
+        "model": "四度轮动 v2",
+        "summary": "科技成长完成一次全面总攻，下一交易日重点看半导体和华为算力核心的高位承接。若核心高开低走或成交额快速萎缩，先按分歧处理；若核心继续换手晋级，则看主线的二次扩散。",
+        "confidence": "中",
+        "positionAdvice": "30%—50%",
+        "riskLevel": "中高",
+        "probabilities": [
+          {
+            "label": "科技主线延续",
+            "weight": 45,
+            "tone": "attack"
+          },
+          {
+            "label": "高位分歧震荡",
+            "weight": 35,
+            "tone": "neutral"
+          },
+          {
+            "label": "全面加速",
+            "weight": 15,
+            "tone": "attack"
+          },
+          {
+            "label": "快速回撤",
+            "weight": 5,
+            "tone": "risk"
+          }
+        ],
+        "sectors": [
+          {
+            "name": "半导体 / 先进封装",
+            "score": 88,
+            "tone": "strong",
+            "view": "第一主线",
+            "action": "只做核心和换手充分的强势股，不追后排",
+            "risk": "单日涨幅过大，次日分歧加大",
+            "factors": {
+              "strength": 95,
+              "volume": 90,
+              "structure": 88,
+              "catalyst": 92,
+              "safety": 45
+            }
+          },
+          {
+            "name": "华为算力 / AI算力 / CPO",
+            "score": 86,
+            "tone": "strong",
+            "view": "第二主线",
+            "action": "看证通电子、常山北明等核心承接",
+            "risk": "板块扩散过快，后排辨识度下降",
+            "factors": {
+              "strength": 92,
+              "volume": 88,
+              "structure": 82,
+              "catalyst": 90,
+              "safety": 46
+            }
+          },
+          {
+            "name": "PCB / 元件 / 人形机器人",
+            "score": 78,
+            "tone": "medium",
+            "view": "扩散方向",
+            "action": "只做板块核心，不追低位跟风",
+            "risk": "补涨扩散后容易分化",
+            "factors": {
+              "strength": 82,
+              "volume": 78,
+              "structure": 72,
+              "catalyst": 80,
+              "safety": 50
+            }
+          },
+          {
+            "name": "煤炭 / 银行 / 电信",
+            "score": 28,
+            "tone": "risk",
+            "view": "防守退潮",
+            "action": "暂时不左侧抄底，等科技主线分歧后再看",
+            "risk": "风险偏好上升时资金持续流出",
+            "factors": {
+              "strength": 20,
+              "volume": 35,
+              "structure": 30,
+              "catalyst": 28,
+              "safety": 48
+            }
+          }
+        ],
+        "stocks": [
+          {
+            "name": "证通电子",
+            "code": "002197",
+            "sector": "计算机设备 / 华为概念",
+            "score": 86,
+            "priority": "第一优先",
+            "setup": "3板 + 华为算力核心",
+            "trigger": "高开承接强，板块继续扩散",
+            "invalidation": "高开低走或跌破前一日涨停价",
+            "risk": "高位连板，分歧风险大",
+            "factors": {
+              "sector": 92,
+              "momentum": 90,
+              "volume": 84,
+              "catalyst": 88,
+              "riskControl": 42
+            }
+          },
+          {
+            "name": "宏达高科",
+            "code": "002144",
+            "sector": "纺织制造 / 机器人概念",
+            "score": 82,
+            "priority": "第二优先",
+            "setup": "3板 + 机器人低位连板",
+            "trigger": "机器人概念继续强，换手后回封",
+            "invalidation": "炸板或跌破前一日收盘",
+            "risk": "题材属性强，业绩弹性有限",
+            "factors": {
+              "sector": 80,
+              "momentum": 86,
+              "volume": 78,
+              "catalyst": 76,
+              "riskControl": 48
+            }
+          },
+          {
+            "name": "鹿山新材",
+            "code": "603051",
+            "sector": "化学制品 / 商业航天",
+            "score": 78,
+            "priority": "半导体材料观察",
+            "setup": "2板 + 新材料",
+            "trigger": "半导体主线继续强，保持换手",
+            "invalidation": "板块高潮后分歧或跌破前收",
+            "risk": "补涨属性强，需看主线延续",
+            "factors": {
+              "sector": 82,
+              "momentum": 78,
+              "volume": 76,
+              "catalyst": 78,
+              "riskControl": 52
+            }
+          },
+          {
+            "name": "骏亚科技",
+            "code": "603386",
+            "sector": "元件 / 半导体概念",
+            "score": 76,
+            "priority": "PCB观察",
+            "setup": "2板 + PCB扩散",
+            "trigger": "PCB方向继续获得资金，核心股承接",
+            "invalidation": "板块补涨结束或跌破前低",
+            "risk": "扩散方向，容易受高位情绪拖累",
+            "factors": {
+              "sector": 80,
+              "momentum": 74,
+              "volume": 76,
+              "catalyst": 78,
+              "riskControl": 54
+            }
+          },
+          {
+            "name": "崇达技术",
+            "code": "002815",
+            "sector": "元件 / PCB",
+            "score": 74,
+            "priority": "补涨观察",
+            "setup": "2板 + PCB核心",
+            "trigger": "PCB板块继续放量，个股保持强势",
+            "invalidation": "炸板或板块核心转弱",
+            "risk": "高位科技分歧时波动加大",
+            "factors": {
+              "sector": 78,
+              "momentum": 72,
+              "volume": 76,
+              "catalyst": 74,
+              "riskControl": 56
+            }
+          }
+        ],
+        "scenarios": [
+          {
+            "name": "强延续剧本",
+            "condition": "半导体和华为算力核心高开承接，成交额维持1.8万亿以上",
+            "plan": "只看第一、第二主线核心，不追后排"
+          },
+          {
+            "name": "分歧剧本",
+            "condition": "核心高开低走，涨停数量明显减少",
+            "plan": "降低仓位，等分歧后核心回踩确认"
+          },
+          {
+            "name": "回撤剧本",
+            "condition": "高标批量断板，成交额快速萎缩",
+            "plan": "防守，回避高位科技和补涨股"
+          }
+        ],
+        "checklist": [
+          "9:25—9:35看证通电子、宏达高科竞价和承接",
+          "10:00前看半导体/华为算力核心是否继续扩散",
+          "成交额能否维持1.8万亿以上",
+          "涨停数量能否保持高位但不过度一致",
+          "高标断板或跌停增加时降低仓位"
+        ],
+        "scorecard": {
+          "sampleSize": 0,
+          "hitRate": null,
+          "avgNextDayReturn": null,
+          "note": "样本不足，暂不展示胜率。"
+        },
+        "disclaimer": "模型分数是相对优先级，不是统计概率，也不代表必然上涨。必须等触发条件出现。"
+      }
+    },
+    {
+      "id": "2026-11-18",
+      "date": "2026-11-18",
+      "weekday": "周三",
+      "title": "A股收盘情报",
+      "verdict": "震荡",
+      "stance": "neutral",
+      "summary": "指数午后翻红，但两市逾4100只个股下跌，成交额继续缩量。盘面更像政策澄清与宽基ETF承接带来的情绪修复，科技方向局部抱团，持续性仍要看成交额和上涨覆盖能否改善。",
+      "indices": [
+        {
+          "name": "上证指数",
+          "value": 3587.83,
+          "change": 0.09
+        },
+        {
+          "name": "深证成指",
+          "value": 10659.41,
+          "change": 0.2
+        },
+        {
+          "name": "创业板指",
+          "value": 2311.62,
+          "change": 0.85
+        },
+        {
+          "name": "科创50",
+          "value": 1247.99,
+          "change": 2.19
+        }
+      ],
+      "metrics": [
+        {
+          "label": "两市成交额",
+          "value": "1.37万亿",
+          "note": "较20日均值约0.82倍"
+        },
+        {
+          "label": "涨跌家数",
+          "value": "1318 / 4132",
+          "note": "上涨 / 下跌"
+        },
+        {
+          "label": "涨停 / 跌停",
+          "value": "41 / 40",
+          "note": "东方财富涨停池口径"
+        },
+        {
+          "label": "炸板率",
+          "value": "约37%",
+          "note": "24家炸板"
+        },
+        {
+          "label": "最高连板",
+          "value": "4板",
+          "note": "华东重机"
+        },
+        {
+          "label": "市场状态",
+          "value": "缩量修复",
+          "note": "指数红、个股弱"
+        }
+      ],
+      "hotspots": [
+        {
+          "rank": "01",
+          "name": "算力 / IT服务 / 通信服务",
+          "tone": "strong",
+          "summary": "IT服务Ⅱ7只涨停、通信服务5只涨停，算力租赁、算力概念、英伟达概念集体活跃，是午后科技修复的主要载体。",
+          "catalyst": "英伟达财报确认收入和交付进展；午后宽基ETF放量；监管澄清市场传言",
+          "risk": "成交额继续缩量，板块内部高位股分化明显，后排持续性不足。"
+        },
+        {
+          "rank": "02",
+          "name": "半导体 / 元件 / 通信设备",
+          "tone": "medium",
+          "summary": "科技硬件跟随算力方向修复，PCB、元件、通信设备出现局部强势，但更多是核心股带动。",
+          "catalyst": "AI算力资本开支预期和英伟达产业链情绪修复",
+          "risk": "高位筹码仍未完全稳定，追高容易遇到冲高回落。"
+        },
+        {
+          "rank": "03",
+          "name": "工程机械 / 设备",
+          "tone": "defensive",
+          "summary": "华东重机4板维持情绪高度，但板块整体扩散有限，更偏个股行情。",
+          "catalyst": "连板高度和低位设备补涨",
+          "risk": "4板高位波动大，一旦断板会拖累短线情绪。"
+        }
+      ],
+      "weakness": [
+        {
+          "name": "影视院线",
+          "text": "前期热点退潮，资金转向算力和通信。"
+        },
+        {
+          "name": "贵金属",
+          "text": "金价与外部风险偏好变化压制板块表现。"
+        },
+        {
+          "name": "游戏 / 医疗服务",
+          "text": "缺乏持续催化，跌幅居前。"
+        }
+      ],
+      "watchlist": [
+        {
+          "name": "情绪龙头",
+          "tickers": [
+            "华东重机"
+          ],
+          "trigger": "高开后分时承接强，不破今日涨停价",
+          "invalidation": "高开低走或跌破今日涨停价"
+        },
+        {
+          "name": "连板观察",
+          "tickers": [
+            "泰嘉股份"
+          ],
+          "trigger": "换手充分后继续放量走强，板块不拖累",
+          "invalidation": "炸板或跌破前一交易日收盘"
+        },
+        {
+          "name": "通信/华为概念",
+          "tickers": [
+            "中嘉博创"
+          ],
+          "trigger": "通信服务板块继续强于指数，首板转强",
+          "invalidation": "开盘弱于板块或跌破前一日低点"
+        },
+        {
+          "name": "算力首板核心",
+          "tickers": [
+            "证通电子",
+            "润建股份",
+            "中贝通信"
+          ],
+          "trigger": "算力概念继续扩散，个股放量突破",
+          "invalidation": "板块高潮后分歧或跌破前收"
+        },
+        {
+          "name": "科技权重",
+          "tickers": [
+            "深南电路",
+            "沪电股份"
+          ],
+          "trigger": "PCB/算力硬件继续修复且成交额放大",
+          "invalidation": "重新放量下跌或指数回落"
+        }
+      ],
+      "institutions": "今天的反转更像政策信息澄清、宽基ETF承接和外部风险偏好修复的共振，不是全面基本面拐点。机构更关注成交额能否恢复、科技订单和业绩兑现。",
+      "hotMoney": "短线资金集中在算力、IT服务和通信，最高高度是华东重机4板，但连板梯队只有2板承接，属于缩量修复中的局部抱团，不适合无脑追后排。",
+      "risks": [
+        "成交额继续缩量，指数修复无法扩散到多数个股",
+        "4板龙头断板导致短线情绪二次降温",
+        "科技高位股冲高回落",
+        "影视、贵金属等旧热点继续退潮"
+      ],
+      "sources": [
+        {
+          "label": "东方财富 · 上证指数",
+          "url": "https://quote.eastmoney.com/zs000001.html"
+        },
+        {
+          "label": "东方财富 · 深证成指",
+          "url": "https://quote.eastmoney.com/zs399001.html"
+        },
+        {
+          "label": "2026-11-18 收盘复盘",
+          "url": "https://agudashi.com/4963.html"
+        },
+        {
+          "label": "腾讯新闻 · 11月18日反转逻辑",
+          "url": "https://news.qq.com/rain/a/20261118A0DI1200"
+        }
+      ],
+      "nextSessionDate": "2026-11-19",
+      "outlook": {
+        "model": "四度轮动 v2",
+        "summary": "指数修复但成交额和上涨家数没有同步改善，下一交易日优先看科技核心能否继续承接；如果4板龙头断板或成交额继续缩量，防守级别需要提高。",
+        "confidence": "低",
+        "positionAdvice": "20%—40%",
+        "riskLevel": "偏高",
+        "probabilities": [
+          {
+            "label": "震荡分化",
+            "weight": 40,
+            "tone": "neutral"
+          },
+          {
+            "label": "科技修复延续",
+            "weight": 35,
+            "tone": "attack"
+          },
+          {
+            "label": "二次回落",
+            "weight": 20,
+            "tone": "risk"
+          },
+          {
+            "label": "全面进攻",
+            "weight": 5,
+            "tone": "attack"
+          }
+        ],
+        "sectors": [
+          {
+            "name": "算力 / IT服务 / 通信",
+            "score": 78,
+            "tone": "strong",
+            "view": "主线候选",
+            "action": "只看核心和换手充分的个股，不追后排",
+            "risk": "缩量环境下轮动速度快",
+            "factors": {
+              "strength": 82,
+              "volume": 66,
+              "structure": 74,
+              "catalyst": 84,
+              "safety": 48
+            }
+          },
+          {
+            "name": "半导体 / 元件 / PCB",
+            "score": 72,
+            "tone": "medium",
+            "view": "科技修复",
+            "action": "等核心股回踩确认，不追高",
+            "risk": "高位筹码尚未完全稳定",
+            "factors": {
+              "strength": 75,
+              "volume": 60,
+              "structure": 68,
+              "catalyst": 78,
+              "safety": 50
+            }
+          },
+          {
+            "name": "工程机械 / 设备",
+            "score": 64,
+            "tone": "defensive",
+            "view": "情绪高度",
+            "action": "只观察龙头4板承接，不做跟风",
+            "risk": "板块扩散有限",
+            "factors": {
+              "strength": 66,
+              "volume": 58,
+              "structure": 60,
+              "catalyst": 62,
+              "safety": 44
+            }
+          },
+          {
+            "name": "影视 / 贵金属 / 游戏",
+            "score": 30,
+            "tone": "risk",
+            "view": "退潮方向",
+            "action": "不左侧抄底，等缩量企稳",
+            "risk": "旧热点继续退潮",
+            "factors": {
+              "strength": 24,
+              "volume": 38,
+              "structure": 30,
+              "catalyst": 32,
+              "safety": 36
+            }
+          }
+        ],
+        "stocks": [
+          {
+            "name": "华东重机",
+            "code": "002685",
+            "sector": "工程机械 / 半导体概念",
+            "score": 82,
+            "priority": "第一优先",
+            "setup": "4板高度 + 科技题材",
+            "trigger": "高开后分时承接强，不破今日涨停价",
+            "invalidation": "高开低走或跌破今日涨停价",
+            "risk": "高位4板，断板风险大",
+            "factors": {
+              "sector": 82,
+              "momentum": 90,
+              "volume": 78,
+              "catalyst": 76,
+              "riskControl": 42
+            }
+          },
+          {
+            "name": "泰嘉股份",
+            "code": "002843",
+            "sector": "通用设备 / 光伏概念",
+            "score": 76,
+            "priority": "第二优先",
+            "setup": "2板连板梯队",
+            "trigger": "换手充分后继续放量走强",
+            "invalidation": "炸板或跌破前一交易日收盘",
+            "risk": "板块带动有限，独立性不足",
+            "factors": {
+              "sector": 68,
+              "momentum": 80,
+              "volume": 76,
+              "catalyst": 62,
+              "riskControl": 54
+            }
+          },
+          {
+            "name": "中嘉博创",
+            "code": "000889",
+            "sector": "通信服务 / 华为概念",
+            "score": 74,
+            "priority": "首板核心",
+            "setup": "首板 + 通信服务",
+            "trigger": "板块继续强于指数，个股承接强",
+            "invalidation": "跌破前一日低点或板块转弱",
+            "risk": "首板分歧，持续性待确认",
+            "factors": {
+              "sector": 78,
+              "momentum": 62,
+              "volume": 70,
+              "catalyst": 70,
+              "riskControl": 58
+            }
+          },
+          {
+            "name": "证通电子",
+            "code": "002197",
+            "sector": "计算机设备 / 算力概念",
+            "score": 72,
+            "priority": "算力观察",
+            "setup": "算力首板",
+            "trigger": "算力概念继续扩散，放量突破",
+            "invalidation": "板块高潮后分歧或跌破前收",
+            "risk": "轮动速度快，后排容易掉队",
+            "factors": {
+              "sector": 76,
+              "momentum": 66,
+              "volume": 72,
+              "catalyst": 74,
+              "riskControl": 52
+            }
+          },
+          {
+            "name": "润建股份",
+            "code": "002929",
+            "sector": "通信服务 / 算力概念",
+            "score": 70,
+            "priority": "补涨观察",
+            "setup": "算力 + 通信服务",
+            "trigger": "板块内有第二只核心响应，个股放量",
+            "invalidation": "开盘弱于板块或跌破前收",
+            "risk": "补涨属性强，需看板块持续性",
+            "factors": {
+              "sector": 74,
+              "momentum": 60,
+              "volume": 68,
+              "catalyst": 72,
+              "riskControl": 56
+            }
+          }
+        ],
+        "scenarios": [
+          {
+            "name": "强修复剧本",
+            "condition": "科技龙头高开承接，10:00前上涨家数明显增加且成交额放大",
+            "plan": "只看算力/通信核心，不追后排"
+          },
+          {
+            "name": "震荡剧本",
+            "condition": "指数横盘、个股继续分化，成交额没有明显放大",
+            "plan": "控制仓位，等核心回踩确认"
+          },
+          {
+            "name": "弱市剧本",
+            "condition": "4板龙头断板、跌停家数继续增加",
+            "plan": "降低仓位，回避高位科技和旧热点"
+          }
+        ],
+        "checklist": [
+          "9:25—9:35看华东重机和算力核心竞价承接",
+          "10:00前看上涨家数是否明显增加",
+          "观察成交额能否回到1.5万亿以上",
+          "算力/通信只做核心和换手充分的个股",
+          "若4板龙头断板或跌停扩散，降低总仓位"
+        ],
+        "scorecard": {
+          "sampleSize": 0,
+          "hitRate": null,
+          "avgNextDayReturn": null,
+          "note": "样本不足，暂不展示胜率。后续每日记录方向是否延续和优先级第一的个股是否触发。"
+        },
+        "disclaimer": "模型分数是相对优先级，不是统计概率，也不代表必然上涨。必须等触发条件出现。"
+      }
+    },
+    {
+      "id": "2026-11-13",
+      "date": "2026-11-13",
+      "weekday": "周五",
+      "title": "A股收盘情报",
+      "verdict": "防守",
+      "stance": "defensive",
+      "summary": "指数分化、缩量普跌，高位算力链集中兑现，资金转向影视传媒、养殖和银行等低位或防御方向。周五不是进攻日，而是风险释放后的结构性抱团。",
+      "indices": [
+        {
+          "name": "上证指数",
+          "value": 3634.35,
+          "change": -0.59
+        },
+        {
+          "name": "深证成指",
+          "value": 10968.79,
+          "change": -2.05
+        },
+        {
+          "name": "创业板指",
+          "value": 2426.08,
+          "change": -3.32
+        },
+        {
+          "name": "科创50",
+          "value": 1279.66,
+          "change": -2.3
+        }
+      ],
+      "metrics": [
+        {
+          "label": "两市成交额",
+          "value": "1.66万亿",
+          "note": "较20日均值约0.99倍"
+        },
+        {
+          "label": "涨跌家数",
+          "value": "约765 / 4748",
+          "note": "上涨 / 下跌"
+        },
+        {
+          "label": "涨停 / 跌停",
+          "value": "37 / 33",
+          "note": "东方财富涨停池口径"
+        },
+        {
+          "label": "炸板率",
+          "value": "约36%",
+          "note": "21家炸板"
+        },
+        {
+          "label": "最高连板",
+          "value": "4板",
+          "note": "天普股份"
+        },
+        {
+          "label": "市场状态",
+          "value": "缩量普跌",
+          "note": "高位科技兑现"
+        }
+      ],
+      "hotspots": [
+        {
+          "rank": "01",
+          "name": "影视院线 / 短剧",
+          "tone": "strong",
+          "summary": "贺岁档预热、头部影片定档、部分公司业绩边际改善，叠加资金从高位算力链撤出后寻找低位题材。",
+          "catalyst": "影片定档、票房预期、短剧和AI漫剧催化",
+          "risk": "板块高度不足，容易一日游；后排跟风股持续性弱。"
+        },
+        {
+          "rank": "02",
+          "name": "猪肉 / 养殖",
+          "tone": "medium",
+          "summary": "猪价周期预期和低位防御属性共同驱动，属于避险资金轮动方向。",
+          "catalyst": "猪价、产能去化和周期拐点预期",
+          "risk": "高度依赖现货价格，消息刺激容易快速退潮。"
+        },
+        {
+          "rank": "03",
+          "name": "银行 / 红利",
+          "tone": "defensive",
+          "summary": "城农商行走强，主要承担护盘和防御功能，是弱市中的资金避风港。",
+          "catalyst": "低估值、高股息、稳市预期",
+          "risk": "偏防御，不适合用短线追涨思路。"
+        }
+      ],
+      "weakness": [
+        {
+          "name": "CPO / 光模块",
+          "text": "高位拥挤交易集中兑现，龙头放量下杀。"
+        },
+        {
+          "name": "PCB / 元件",
+          "text": "算力硬件链同步走弱，资金流出明显。"
+        },
+        {
+          "name": "小金属 / 玻纤",
+          "text": "周期与成长同时承压，风险偏好下降。"
+        }
+      ],
+      "watchlist": [
+        {
+          "name": "影视传媒",
+          "tickers": [
+            "中国电影",
+            "横店影视",
+            "金逸影视",
+            "博纳影业"
+          ],
+          "trigger": "龙头高开后承接强，板块继续扩散",
+          "invalidation": "高开低走、龙头炸板、后排明显掉队"
+        },
+        {
+          "name": "养殖",
+          "tickers": [
+            "金新农",
+            "天邦食品",
+            "好当家"
+          ],
+          "trigger": "猪价继续走强，板块有持续性",
+          "invalidation": "只有一天行情，次日集体低开"
+        },
+        {
+          "name": "算力 / CPO / PCB",
+          "tickers": [
+            "中际旭创",
+            "新易盛",
+            "天孚通信",
+            "沪电股份"
+          ],
+          "trigger": "缩量止跌，核心股不再创新低",
+          "invalidation": "继续放量下跌，不接飞刀"
+        },
+        {
+          "name": "情绪锚",
+          "tickers": [
+            "天普股份",
+            "金辰股份",
+            "北纬科技"
+          ],
+          "trigger": "高位股继续晋级，短线情绪修复",
+          "invalidation": "高位股补跌，短线继续防守"
+        }
+      ],
+      "institutions": "更像高位拥挤交易出清，而不是所有科技逻辑都坏了。先等筹码稳定，再判断产业趋势是否仍然成立。",
+      "hotMoney": "周五只有影视传媒形成较清晰的题材效应，但最高4板、炸板率约36%，属于弱修复中的抱团，不是全面进攻。",
+      "risks": [
+        "英伟达管理层与财报消息继续扰动算力链",
+        "算力硬件继续放量下跌",
+        "周末政策与外围市场变化",
+        "影视和养殖若只有消息刺激，容易一日游"
+      ],
+      "sources": [
+        {
+          "label": "东方财富 · 上证指数",
+          "url": "https://quote.eastmoney.com/zs000001.html"
+        },
+        {
+          "label": "东方财富 · 深证成指",
+          "url": "https://quote.eastmoney.com/zs399001.html"
+        },
+        {
+          "label": "公开收盘复盘",
+          "url": "https://caifuhao.eastmoney.com/news/20261113192309903718780"
+        },
+        {
+          "label": "影视板块个股分析",
+          "url": "https://finance.sina.com.cn/stock/aiassist/ydfx/2026-11-13/doc-iniyqfwf1239359.shtml"
+        }
+      ],
+      "nextSessionDate": "2026-11-16",
+      "outlook": {
+        "model": "四度轮动 v2",
+        "summary": "下一交易日优先判断：影视传媒能否从抱团升级为主线；若高位股断板，则全面转防守。模型更偏向低吸核心，不追后排。",
+        "probabilities": [
+          {
+            "label": "防守 + 轮动延续",
+            "weight": 55,
+            "tone": "defensive"
+          },
+          {
+            "label": "科技超跌修复",
+            "weight": 25,
+            "tone": "neutral"
+          },
+          {
+            "label": "全面进攻",
+            "weight": 8,
+            "tone": "attack"
+          },
+          {
+            "label": "加速退潮",
+            "weight": 12,
+            "tone": "risk"
+          }
+        ],
+        "sectors": [
+          {
+            "name": "影视院线 / 短剧",
+            "score": 78,
+            "tone": "strong",
+            "view": "主线候选",
+            "action": "只看龙头分歧回踩，不追后排",
+            "risk": "连续加速后容易一致转分歧",
+            "factors": {
+              "strength": 86,
+              "volume": 82,
+              "structure": 75,
+              "catalyst": 76,
+              "safety": 58
+            }
+          },
+          {
+            "name": "猪肉 / 养殖",
+            "score": 66,
+            "tone": "medium",
+            "view": "轮动候选",
+            "action": "看猪价和板块扩散，只做核心",
+            "risk": "现货不配合时容易一日游",
+            "factors": {
+              "strength": 70,
+              "volume": 62,
+              "structure": 66,
+              "catalyst": 68,
+              "safety": 64
+            }
+          },
+          {
+            "name": "银行 / 红利",
+            "score": 63,
+            "tone": "defensive",
+            "view": "防守方向",
+            "action": "弱市看承接，不按题材追涨",
+            "risk": "偏防守，弹性有限",
+            "factors": {
+              "strength": 61,
+              "volume": 57,
+              "structure": 70,
+              "catalyst": 52,
+              "safety": 82
+            }
+          },
+          {
+            "name": "算力 / CPO / PCB",
+            "score": 51,
+            "tone": "neutral",
+            "view": "超跌观察",
+            "action": "等缩量止跌和核心股修复，不左侧接飞刀",
+            "risk": "高位筹码仍在出清",
+            "factors": {
+              "strength": 38,
+              "volume": 32,
+              "structure": 46,
+              "catalyst": 58,
+              "safety": 34
+            }
+          }
+        ],
+        "stocks": [
+          {
+            "name": "中国电影",
+            "code": "600977",
+            "sector": "影视院线",
+            "score": 81,
+            "priority": "第一优先",
+            "setup": "板块龙头 + 放量涨停",
+            "trigger": "板块高开且分时承接强，价格不破前一交易日收盘",
+            "invalidation": "跌破涨停价或影视龙头集体转弱",
+            "risk": "高位一致后分歧，追高风险大",
+            "factors": {
+              "sector": 88,
+              "momentum": 84,
+              "volume": 80,
+              "catalyst": 82,
+              "riskControl": 56
+            }
+          },
+          {
+            "name": "横店影视",
+            "code": "603103",
+            "sector": "影视院线",
+            "score": 76,
+            "priority": "第二优先",
+            "setup": "连板梯队 + 低位补涨",
+            "trigger": "龙头维持强势，自身换手充分后再上攻",
+            "invalidation": "板块后排掉队或自身放量炸板",
+            "risk": "跟风属性强，独立性不足",
+            "factors": {
+              "sector": 80,
+              "momentum": 78,
+              "volume": 74,
+              "catalyst": 72,
+              "riskControl": 62
+            }
+          },
+          {
+            "name": "金逸影视",
+            "code": "002905",
+            "sector": "影视院线",
+            "score": 73,
+            "priority": "第三优先",
+            "setup": "影视院线联动",
+            "trigger": "板块前排继续晋级，分时强于同板块",
+            "invalidation": "开盘弱于板块或跌破前一日低点",
+            "risk": "容量较小，波动剧烈",
+            "factors": {
+              "sector": 76,
+              "momentum": 73,
+              "volume": 70,
+              "catalyst": 68,
+              "riskControl": 61
+            }
+          },
+          {
+            "name": "金新农",
+            "code": "002548",
+            "sector": "猪肉养殖",
+            "score": 67,
+            "priority": "轮动观察",
+            "setup": "猪价预期 + 板块弹性",
+            "trigger": "猪价继续走强，板块有第二只核心响应",
+            "invalidation": "板块高开低走或现货价格转弱",
+            "risk": "周期股对现货价格高度敏感",
+            "factors": {
+              "sector": 68,
+              "momentum": 66,
+              "volume": 72,
+              "catalyst": 71,
+              "riskControl": 58
+            }
+          },
+          {
+            "name": "中际旭创",
+            "code": "300308",
+            "sector": "CPO / 算力",
+            "score": 54,
+            "priority": "只观察",
+            "setup": "超跌修复候选",
+            "trigger": "缩量止跌且核心股重新站上5日线",
+            "invalidation": "继续放量下跌或英伟达链再出利空",
+            "risk": "左侧抄底风险高，不适合提前埋伏",
+            "factors": {
+              "sector": 42,
+              "momentum": 34,
+              "volume": 38,
+              "catalyst": 56,
+              "riskControl": 30
+            }
+          }
+        ],
+        "scenarios": [
+          {
+            "name": "强势剧本",
+            "condition": "影视龙头高开，10:00前板块涨幅超过2%，成交额放大",
+            "plan": "只看影视核心，不追后排；核心回踩不破再考虑"
+          },
+          {
+            "name": "震荡剧本",
+            "condition": "指数低开，但银行、红利和养殖有承接",
+            "plan": "观察防守和轮动方向，不追高位科技"
+          },
+          {
+            "name": "弱市剧本",
+            "condition": "高位4板断板，跌停家数继续增加",
+            "plan": "降低仓位，等尾盘；不接算力飞刀"
+          }
+        ],
+        "disclaimer": "模型分数是相对优先级，不是统计概率，也不代表必然上涨。必须等触发条件出现。",
+        "confidence": "中",
+        "positionAdvice": "20%—40%",
+        "riskLevel": "偏高",
+        "scorecard": {
+          "sampleSize": 0,
+          "hitRate": null,
+          "avgNextDayReturn": null,
+          "note": "样本不足，暂不展示胜率。后续每日记录“方向是否延续、优先级第一的个股是否触发”，积累至少20个交易日后再做统计。"
+        },
+        "checklist": [
+          "9:25—9:35：先看影视龙头竞价和开盘承接，弱于板块说明一致性不足",
+          "10:00前：跌停家数继续增加或高位股批量炸板，降低当日操作级别",
+          "科技链：没有缩量止跌前不左侧抄底，尤其不接放量阴线",
+          "板块内部：只做龙头或核心中军，后排跟风股不作为第一选择",
+          "总仓位：弱修复阶段控制在20%—40%，单票不超过总仓位三分之一"
+        ]
+      }
+    }
+  ]
+}
