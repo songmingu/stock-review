@@ -1,6 +1,374 @@
 {
-  "updatedAt": "2026-12-02T10:20:58.021Z",
+  "updatedAt": "2026-12-03T05:58:06.221Z",
   "reports": [
+    {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "weekday": "周四",
+      "title": "A股盘中情报",
+      "session": "midday",
+      "asOf": "11:40",
+      "verdict": "高位分歧",
+      "stance": "neutral",
+      "summary": "上午上涨3687家、下跌2829家，涨停39只、跌停8只，最高连板3板。高位分歧，优先观察化学制品、IT服务Ⅱ、化学原料的核心承接。",
+      "indices": [
+        {
+          "name": "上证指数",
+          "value": 3653.53,
+          "change": -0.39
+        },
+        {
+          "name": "深证成指",
+          "value": 11017.23,
+          "change": -0.41
+        },
+        {
+          "name": "创业板指",
+          "value": 2461.06,
+          "change": -0.94
+        },
+        {
+          "name": "科创50",
+          "value": 1379.95,
+          "change": -1.27
+        }
+      ],
+      "metrics": [
+        {
+          "label": "两市成交额",
+          "value": "13134.75亿",
+          "note": "约为近20日均值的0.8倍"
+        },
+        {
+          "label": "涨跌家数",
+          "value": "3687 / 2829",
+          "note": "另有240家平盘"
+        },
+        {
+          "label": "涨停 / 跌停",
+          "value": "39 / 8",
+          "note": "东方财富涨停池与跌停池口径"
+        },
+        {
+          "label": "炸板率",
+          "value": "约44.3%",
+          "note": "31家炸板"
+        },
+        {
+          "label": "最高连板",
+          "value": "3板",
+          "note": "按涨停池口径"
+        },
+        {
+          "label": "连板 / 首板",
+          "value": "8 / 31",
+          "note": "连板数量优先排序"
+        }
+      ],
+      "hotspots": [
+        {
+          "rank": "01",
+          "name": "化学制品",
+          "tone": "strong",
+          "summary": "化学制品方向涨停15只，连板0只，是当前较强的板块之一。",
+          "catalyst": "基于公开行情和涨停结构判断，消息面需另行核实。",
+          "risk": "高位分歧时后排容易先掉队。"
+        },
+        {
+          "rank": "02",
+          "name": "IT服务Ⅱ",
+          "tone": "medium",
+          "summary": "IT服务Ⅱ方向涨停4只，连板3只，是当前较强的板块之一。",
+          "catalyst": "基于公开行情和涨停结构判断，消息面需另行核实。",
+          "risk": "高位分歧时后排容易先掉队。"
+        },
+        {
+          "rank": "03",
+          "name": "化学原料",
+          "tone": "medium",
+          "summary": "化学原料方向涨停3只，连板0只，是当前较强的板块之一。",
+          "catalyst": "基于公开行情和涨停结构判断，消息面需另行核实。",
+          "risk": "高位分歧时后排容易先掉队。"
+        }
+      ],
+      "weakness": [
+        {
+          "name": "高位后排",
+          "text": "指数和涨停结构转弱时，第一批掉队的通常是缺少成交额和辨识度的跟风股。"
+        },
+        {
+          "name": "炸板股",
+          "text": "当前炸板31家，追高容错率下降。"
+        },
+        {
+          "name": "财务异常股",
+          "text": "已从涨停梯队和突破统计中剔除。"
+        }
+      ],
+      "watchlist": [
+        {
+          "name": "红太阳",
+          "tickers": [
+            "红太阳"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        },
+        {
+          "name": "嘉环科技",
+          "tickers": [
+            "嘉环科技"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        },
+        {
+          "name": "东华软件",
+          "tickers": [
+            "东华软件"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        },
+        {
+          "name": "先锋电子",
+          "tickers": [
+            "先锋电子"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        },
+        {
+          "name": "荣联科技",
+          "tickers": [
+            "荣联科技"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        }
+      ],
+      "institutions": "云端规则报告仅使用公开行情，不推断未公开机构行为。",
+      "hotMoney": "连板高度3板，资金偏好化学制品。",
+      "risks": [
+        "数据来自公开接口，接口异常时可能延迟",
+        "高标分歧时波动放大",
+        "本报告为规则化情景判断，不构成投资建议"
+      ],
+      "sources": [
+        {
+          "label": "东方财富 · 上证指数",
+          "url": "https://quote.eastmoney.com/zs000001.html"
+        },
+        {
+          "label": "东方财富 · 涨停板行情",
+          "url": "https://quote.eastmoney.com/center/gridlist.html#limit_up_pool"
+        },
+        {
+          "label": "腾讯证券 · 个股K线",
+          "url": "https://gu.qq.com/"
+        }
+      ],
+      "nextSessionDate": "下个交易日",
+      "outlook": {
+        "model": "四度轮动 · 云端版",
+        "summary": "高位分歧。重点看化学制品、IT服务Ⅱ、化学原料的核心能否承接；若涨停数量继续下降，降低仓位。",
+        "confidence": "中",
+        "positionAdvice": "20%—35%",
+        "riskLevel": "中高",
+        "probabilities": [
+          {
+            "label": "强势延续",
+            "weight": 25,
+            "tone": "attack"
+          },
+          {
+            "label": "震荡分化",
+            "weight": 40,
+            "tone": "neutral"
+          },
+          {
+            "label": "继续退潮",
+            "weight": 15,
+            "tone": "risk"
+          },
+          {
+            "label": "全面转强",
+            "weight": 5,
+            "tone": "attack"
+          }
+        ],
+        "sectors": [
+          {
+            "name": "化学制品",
+            "score": 80,
+            "tone": "strong",
+            "view": "第一观察",
+            "action": "只看核心和成交额靠前个股",
+            "risk": "高位分歧风险",
+            "factors": {
+              "strength": 75,
+              "volume": 70,
+              "structure": 68,
+              "catalyst": 66,
+              "safety": 45
+            }
+          },
+          {
+            "name": "IT服务Ⅱ",
+            "score": 74,
+            "tone": "medium",
+            "view": "分支观察",
+            "action": "只看核心和成交额靠前个股",
+            "risk": "高位分歧风险",
+            "factors": {
+              "strength": 70,
+              "volume": 67,
+              "structure": 64,
+              "catalyst": 66,
+              "safety": 45
+            }
+          },
+          {
+            "name": "化学原料",
+            "score": 68,
+            "tone": "medium",
+            "view": "分支观察",
+            "action": "只看核心和成交额靠前个股",
+            "risk": "高位分歧风险",
+            "factors": {
+              "strength": 65,
+              "volume": 64,
+              "structure": 60,
+              "catalyst": 66,
+              "safety": 45
+            }
+          }
+        ],
+        "stocks": [
+          {
+            "name": "红太阳",
+            "code": "000525",
+            "sector": "农化制品",
+            "score": 80,
+            "priority": "第一观察",
+            "setup": "连板 3",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 75,
+              "momentum": 80,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "name": "嘉环科技",
+            "code": "603206",
+            "sector": "通信服务",
+            "score": 76,
+            "priority": "第2观察",
+            "setup": "连板 2",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 72,
+              "momentum": 76,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "name": "东华软件",
+            "code": "002065",
+            "sector": "IT服务Ⅱ",
+            "score": 72,
+            "priority": "第3观察",
+            "setup": "连板 2",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 69,
+              "momentum": 72,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "name": "先锋电子",
+            "code": "002767",
+            "sector": "通用设备",
+            "score": 68,
+            "priority": "第4观察",
+            "setup": "连板 2",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 66,
+              "momentum": 68,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "name": "荣联科技",
+            "code": "002642",
+            "sector": "IT服务Ⅱ",
+            "score": 64,
+            "priority": "第5观察",
+            "setup": "连板 2",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 63,
+              "momentum": 64,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          }
+        ],
+        "scenarios": [
+          {
+            "name": "强势延续",
+            "condition": "核心封板稳定且涨停数量增加",
+            "plan": "只做核心，不追后排"
+          },
+          {
+            "name": "震荡分化",
+            "condition": "指数横盘但涨停数量减少",
+            "plan": "降低仓位，等待收盘确认"
+          },
+          {
+            "name": "继续退潮",
+            "condition": "高标开板、跌停增加",
+            "plan": "防守，暂停接力"
+          }
+        ],
+        "checklist": [
+          "看核心高标是否开板",
+          "看涨停数量是否回升",
+          "看成交额是否继续放大",
+          "看跌停和炸板是否增加",
+          "看热点板块是否仍有涨停助攻"
+        ],
+        "scorecard": {
+          "sampleSize": 0,
+          "hitRate": null,
+          "avgNextDayReturn": null,
+          "note": "云端首版样本不足，不展示胜率。"
+        },
+        "disclaimer": "云端规则报告仅用于行情复盘，不构成投资建议。"
+      }
+    },
     {
       "id": "2026-12-02",
       "date": "2026-12-02",
