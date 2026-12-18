@@ -1,6 +1,374 @@
 {
-  "updatedAt": "2026-12-17T08:40:12.287Z",
+  "updatedAt": "2026-12-18T08:40:00.177Z",
   "reports": [
+    {
+      "id": "2026-12-18",
+      "date": "2026-12-18",
+      "weekday": "周五",
+      "title": "A股收盘情报",
+      "session": "close",
+      "asOf": "16:00",
+      "verdict": "防守，等待情绪修复",
+      "stance": "defensive",
+      "summary": "收盘上涨1959家、下跌4534家，涨停21只、跌停12只，最高连板2板。防守，等待情绪修复，优先观察通信设备、IT服务Ⅱ、半导体的核心承接。",
+      "indices": [
+        {
+          "name": "上证指数",
+          "value": 3619.74,
+          "change": 0.1
+        },
+        {
+          "name": "深证成指",
+          "value": 10722.55,
+          "change": -0.84
+        },
+        {
+          "name": "创业板指",
+          "value": 2338.39,
+          "change": -1.19
+        },
+        {
+          "name": "科创50",
+          "value": 1343.9,
+          "change": 0.28
+        }
+      ],
+      "metrics": [
+        {
+          "label": "两市成交额",
+          "value": "13466.43亿",
+          "note": "约为近20日均值的0.83倍"
+        },
+        {
+          "label": "涨跌家数",
+          "value": "1959 / 4534",
+          "note": "另有263家平盘"
+        },
+        {
+          "label": "涨停 / 跌停",
+          "value": "21 / 12",
+          "note": "东方财富涨停池与跌停池口径"
+        },
+        {
+          "label": "炸板率",
+          "value": "约44.7%",
+          "note": "17家炸板"
+        },
+        {
+          "label": "最高连板",
+          "value": "2板",
+          "note": "按涨停池口径"
+        },
+        {
+          "label": "连板 / 首板",
+          "value": "4 / 17",
+          "note": "连板数量优先排序"
+        }
+      ],
+      "hotspots": [
+        {
+          "rank": "01",
+          "name": "通信设备",
+          "tone": "strong",
+          "summary": "通信设备方向涨停2只，连板1只，是当前较强的板块之一。",
+          "catalyst": "基于公开行情和涨停结构判断，消息面需另行核实。",
+          "risk": "高位分歧时后排容易先掉队。"
+        },
+        {
+          "rank": "02",
+          "name": "IT服务Ⅱ",
+          "tone": "medium",
+          "summary": "IT服务Ⅱ方向涨停2只，连板0只，是当前较强的板块之一。",
+          "catalyst": "基于公开行情和涨停结构判断，消息面需另行核实。",
+          "risk": "高位分歧时后排容易先掉队。"
+        },
+        {
+          "rank": "03",
+          "name": "半导体",
+          "tone": "medium",
+          "summary": "半导体方向涨停2只，连板0只，是当前较强的板块之一。",
+          "catalyst": "基于公开行情和涨停结构判断，消息面需另行核实。",
+          "risk": "高位分歧时后排容易先掉队。"
+        }
+      ],
+      "weakness": [
+        {
+          "name": "高位后排",
+          "text": "指数和涨停结构转弱时，第一批掉队的通常是缺少成交额和辨识度的跟风股。"
+        },
+        {
+          "name": "炸板股",
+          "text": "当前炸板17家，追高容错率下降。"
+        },
+        {
+          "name": "财务异常股",
+          "text": "已从涨停梯队和突破统计中剔除。"
+        }
+      ],
+      "watchlist": [
+        {
+          "name": "海能达",
+          "tickers": [
+            "海能达"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        },
+        {
+          "name": "粤宏远Ａ",
+          "tickers": [
+            "粤宏远Ａ"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        },
+        {
+          "name": "海洋王",
+          "tickers": [
+            "海洋王"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        },
+        {
+          "name": "三羊马",
+          "tickers": [
+            "三羊马"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        },
+        {
+          "name": "露笑科技",
+          "tickers": [
+            "露笑科技"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        }
+      ],
+      "institutions": "云端规则报告仅使用公开行情，不推断未公开机构行为。",
+      "hotMoney": "连板高度2板，资金偏好通信设备。",
+      "risks": [
+        "数据来自公开接口，接口异常时可能延迟",
+        "高标分歧时波动放大",
+        "本报告为规则化情景判断，不构成投资建议"
+      ],
+      "sources": [
+        {
+          "label": "东方财富 · 上证指数",
+          "url": "https://quote.eastmoney.com/zs000001.html"
+        },
+        {
+          "label": "东方财富 · 涨停板行情",
+          "url": "https://quote.eastmoney.com/center/gridlist.html#limit_up_pool"
+        },
+        {
+          "label": "腾讯证券 · 个股K线",
+          "url": "https://gu.qq.com/"
+        }
+      ],
+      "nextSessionDate": "下个交易日",
+      "outlook": {
+        "model": "四度轮动 · 云端版",
+        "summary": "防守，等待情绪修复。重点看通信设备、IT服务Ⅱ、半导体的核心能否承接；若涨停数量继续下降，降低仓位。",
+        "confidence": "中低",
+        "positionAdvice": "15%—30%",
+        "riskLevel": "高",
+        "probabilities": [
+          {
+            "label": "强势延续",
+            "weight": 25,
+            "tone": "attack"
+          },
+          {
+            "label": "震荡分化",
+            "weight": 40,
+            "tone": "neutral"
+          },
+          {
+            "label": "继续退潮",
+            "weight": 25,
+            "tone": "risk"
+          },
+          {
+            "label": "全面转强",
+            "weight": 5,
+            "tone": "attack"
+          }
+        ],
+        "sectors": [
+          {
+            "name": "通信设备",
+            "score": 80,
+            "tone": "strong",
+            "view": "第一观察",
+            "action": "只看核心和成交额靠前个股",
+            "risk": "高位分歧风险",
+            "factors": {
+              "strength": 75,
+              "volume": 70,
+              "structure": 68,
+              "catalyst": 66,
+              "safety": 45
+            }
+          },
+          {
+            "name": "IT服务Ⅱ",
+            "score": 74,
+            "tone": "medium",
+            "view": "分支观察",
+            "action": "只看核心和成交额靠前个股",
+            "risk": "高位分歧风险",
+            "factors": {
+              "strength": 70,
+              "volume": 67,
+              "structure": 64,
+              "catalyst": 66,
+              "safety": 45
+            }
+          },
+          {
+            "name": "半导体",
+            "score": 68,
+            "tone": "medium",
+            "view": "分支观察",
+            "action": "只看核心和成交额靠前个股",
+            "risk": "高位分歧风险",
+            "factors": {
+              "strength": 65,
+              "volume": 64,
+              "structure": 60,
+              "catalyst": 66,
+              "safety": 45
+            }
+          }
+        ],
+        "stocks": [
+          {
+            "name": "海能达",
+            "code": "002583",
+            "sector": "通信设备",
+            "score": 80,
+            "priority": "第一观察",
+            "setup": "连板 2",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 75,
+              "momentum": 80,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "name": "粤宏远Ａ",
+            "code": "000573",
+            "sector": "房地产开",
+            "score": 76,
+            "priority": "第2观察",
+            "setup": "连板 2",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 72,
+              "momentum": 76,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "name": "海洋王",
+            "code": "002724",
+            "sector": "照明设备",
+            "score": 72,
+            "priority": "第3观察",
+            "setup": "连板 2",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 69,
+              "momentum": 72,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "name": "三羊马",
+            "code": "001317",
+            "sector": "物流",
+            "score": 68,
+            "priority": "第4观察",
+            "setup": "连板 2",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 66,
+              "momentum": 68,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "name": "露笑科技",
+            "code": "002617",
+            "sector": "电力",
+            "score": 64,
+            "priority": "第5观察",
+            "setup": "首板 · 1板",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 63,
+              "momentum": 64,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          }
+        ],
+        "scenarios": [
+          {
+            "name": "强势延续",
+            "condition": "核心封板稳定且涨停数量增加",
+            "plan": "只做核心，不追后排"
+          },
+          {
+            "name": "震荡分化",
+            "condition": "指数横盘但涨停数量减少",
+            "plan": "降低仓位，等待收盘确认"
+          },
+          {
+            "name": "继续退潮",
+            "condition": "高标开板、跌停增加",
+            "plan": "防守，暂停接力"
+          }
+        ],
+        "checklist": [
+          "看核心高标是否开板",
+          "看涨停数量是否回升",
+          "看成交额是否继续放大",
+          "看跌停和炸板是否增加",
+          "看热点板块是否仍有涨停助攻"
+        ],
+        "scorecard": {
+          "sampleSize": 0,
+          "hitRate": null,
+          "avgNextDayReturn": null,
+          "note": "云端首版样本不足，不展示胜率。"
+        },
+        "disclaimer": "云端规则报告仅用于行情复盘，不构成投资建议。"
+      }
+    },
     {
       "id": "2026-12-17",
       "date": "2026-12-17",
