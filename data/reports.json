@@ -1,6 +1,374 @@
 {
-  "updatedAt": "2026-12-22T08:42:53.625Z",
+  "updatedAt": "2026-12-23T04:31:16.000Z",
   "reports": [
+    {
+      "id": "2026-12-23",
+      "date": "2026-12-23",
+      "weekday": "周三",
+      "title": "A股盘中情报",
+      "session": "midday",
+      "asOf": "11:40",
+      "verdict": "防守，等待情绪修复",
+      "stance": "defensive",
+      "summary": "上午上涨1171家、下跌5454家，涨停18只、跌停6只，最高连板5板。防守，等待情绪修复，优先观察汽车零部、包装印刷、金属新材的核心承接。",
+      "indices": [
+        {
+          "name": "上证指数",
+          "value": 3591.56,
+          "change": -0.32
+        },
+        {
+          "name": "深证成指",
+          "value": 10546.35,
+          "change": -0.71
+        },
+        {
+          "name": "创业板指",
+          "value": 2260.64,
+          "change": -1.06
+        },
+        {
+          "name": "科创50",
+          "value": 1272.81,
+          "change": -0.59
+        }
+      ],
+      "metrics": [
+        {
+          "label": "两市成交额",
+          "value": "7382.25亿",
+          "note": "约为近20日均值的0.46倍"
+        },
+        {
+          "label": "涨跌家数",
+          "value": "1171 / 5454",
+          "note": "另有129家平盘"
+        },
+        {
+          "label": "涨停 / 跌停",
+          "value": "18 / 6",
+          "note": "东方财富涨停池与跌停池口径"
+        },
+        {
+          "label": "炸板率",
+          "value": "约41.9%",
+          "note": "13家炸板"
+        },
+        {
+          "label": "最高连板",
+          "value": "5板",
+          "note": "按涨停池口径"
+        },
+        {
+          "label": "连板 / 首板",
+          "value": "5 / 13",
+          "note": "连板数量优先排序"
+        }
+      ],
+      "hotspots": [
+        {
+          "rank": "01",
+          "name": "汽车零部",
+          "tone": "strong",
+          "summary": "汽车零部方向涨停2只，连板1只，是当前较强的板块之一。",
+          "catalyst": "基于公开行情和涨停结构判断，消息面需另行核实。",
+          "risk": "高位分歧时后排容易先掉队。"
+        },
+        {
+          "rank": "02",
+          "name": "包装印刷",
+          "tone": "medium",
+          "summary": "包装印刷方向涨停2只，连板0只，是当前较强的板块之一。",
+          "catalyst": "基于公开行情和涨停结构判断，消息面需另行核实。",
+          "risk": "高位分歧时后排容易先掉队。"
+        },
+        {
+          "rank": "03",
+          "name": "金属新材",
+          "tone": "medium",
+          "summary": "金属新材方向涨停1只，连板1只，是当前较强的板块之一。",
+          "catalyst": "基于公开行情和涨停结构判断，消息面需另行核实。",
+          "risk": "高位分歧时后排容易先掉队。"
+        }
+      ],
+      "weakness": [
+        {
+          "name": "高位后排",
+          "text": "指数和涨停结构转弱时，第一批掉队的通常是缺少成交额和辨识度的跟风股。"
+        },
+        {
+          "name": "炸板股",
+          "text": "当前炸板13家，追高容错率下降。"
+        },
+        {
+          "name": "财务异常股",
+          "text": "已从涨停梯队和突破统计中剔除。"
+        }
+      ],
+      "watchlist": [
+        {
+          "name": "粤宏远Ａ",
+          "tickers": [
+            "粤宏远Ａ"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        },
+        {
+          "name": "英洛华",
+          "tickers": [
+            "英洛华"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        },
+        {
+          "name": "蒙娜丽莎",
+          "tickers": [
+            "蒙娜丽莎"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        },
+        {
+          "name": "广东鸿图",
+          "tickers": [
+            "广东鸿图"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        },
+        {
+          "name": "安记食品",
+          "tickers": [
+            "安记食品"
+          ],
+          "trigger": "分时承接稳定且板块仍有助攻",
+          "invalidation": "放量跌破分时均线或板块核心转弱"
+        }
+      ],
+      "institutions": "云端规则报告仅使用公开行情，不推断未公开机构行为。",
+      "hotMoney": "连板高度5板，资金偏好汽车零部。",
+      "risks": [
+        "数据来自公开接口，接口异常时可能延迟",
+        "高标分歧时波动放大",
+        "本报告为规则化情景判断，不构成投资建议"
+      ],
+      "sources": [
+        {
+          "label": "东方财富 · 上证指数",
+          "url": "https://quote.eastmoney.com/zs000001.html"
+        },
+        {
+          "label": "东方财富 · 涨停板行情",
+          "url": "https://quote.eastmoney.com/center/gridlist.html#limit_up_pool"
+        },
+        {
+          "label": "腾讯证券 · 个股K线",
+          "url": "https://gu.qq.com/"
+        }
+      ],
+      "nextSessionDate": "下个交易日",
+      "outlook": {
+        "model": "四度轮动 · 云端版",
+        "summary": "防守，等待情绪修复。重点看汽车零部、包装印刷、金属新材的核心能否承接；若涨停数量继续下降，降低仓位。",
+        "confidence": "中低",
+        "positionAdvice": "15%—30%",
+        "riskLevel": "高",
+        "probabilities": [
+          {
+            "label": "强势延续",
+            "weight": 25,
+            "tone": "attack"
+          },
+          {
+            "label": "震荡分化",
+            "weight": 40,
+            "tone": "neutral"
+          },
+          {
+            "label": "继续退潮",
+            "weight": 25,
+            "tone": "risk"
+          },
+          {
+            "label": "全面转强",
+            "weight": 5,
+            "tone": "attack"
+          }
+        ],
+        "sectors": [
+          {
+            "name": "汽车零部",
+            "score": 80,
+            "tone": "strong",
+            "view": "第一观察",
+            "action": "只看核心和成交额靠前个股",
+            "risk": "高位分歧风险",
+            "factors": {
+              "strength": 75,
+              "volume": 70,
+              "structure": 68,
+              "catalyst": 66,
+              "safety": 45
+            }
+          },
+          {
+            "name": "包装印刷",
+            "score": 74,
+            "tone": "medium",
+            "view": "分支观察",
+            "action": "只看核心和成交额靠前个股",
+            "risk": "高位分歧风险",
+            "factors": {
+              "strength": 70,
+              "volume": 67,
+              "structure": 64,
+              "catalyst": 66,
+              "safety": 45
+            }
+          },
+          {
+            "name": "金属新材",
+            "score": 68,
+            "tone": "medium",
+            "view": "分支观察",
+            "action": "只看核心和成交额靠前个股",
+            "risk": "高位分歧风险",
+            "factors": {
+              "strength": 65,
+              "volume": 64,
+              "structure": 60,
+              "catalyst": 66,
+              "safety": 45
+            }
+          }
+        ],
+        "stocks": [
+          {
+            "name": "粤宏远Ａ",
+            "code": "000573",
+            "sector": "房地产开",
+            "score": 80,
+            "priority": "第一观察",
+            "setup": "连板 5",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 75,
+              "momentum": 80,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "name": "英洛华",
+            "code": "000795",
+            "sector": "金属新材",
+            "score": 76,
+            "priority": "第2观察",
+            "setup": "连板 2",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 72,
+              "momentum": 76,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "name": "蒙娜丽莎",
+            "code": "002918",
+            "sector": "家居用品",
+            "score": 72,
+            "priority": "第3观察",
+            "setup": "连板 2",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 69,
+              "momentum": 72,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "name": "广东鸿图",
+            "code": "002101",
+            "sector": "汽车零部",
+            "score": 68,
+            "priority": "第4观察",
+            "setup": "连板 2",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 66,
+              "momentum": 68,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          },
+          {
+            "name": "安记食品",
+            "code": "603696",
+            "sector": "调味发酵",
+            "score": 64,
+            "priority": "第5观察",
+            "setup": "连板 2",
+            "trigger": "开盘或午后承接稳定，板块继续有助攻",
+            "invalidation": "放量跌破分时均线或板块核心转弱",
+            "risk": "高位情绪股波动大",
+            "factors": {
+              "sector": 63,
+              "momentum": 64,
+              "volume": 66,
+              "catalyst": 68,
+              "riskControl": 40
+            }
+          }
+        ],
+        "scenarios": [
+          {
+            "name": "强势延续",
+            "condition": "核心封板稳定且涨停数量增加",
+            "plan": "只做核心，不追后排"
+          },
+          {
+            "name": "震荡分化",
+            "condition": "指数横盘但涨停数量减少",
+            "plan": "降低仓位，等待收盘确认"
+          },
+          {
+            "name": "继续退潮",
+            "condition": "高标开板、跌停增加",
+            "plan": "防守，暂停接力"
+          }
+        ],
+        "checklist": [
+          "看核心高标是否开板",
+          "看涨停数量是否回升",
+          "看成交额是否继续放大",
+          "看跌停和炸板是否增加",
+          "看热点板块是否仍有涨停助攻"
+        ],
+        "scorecard": {
+          "sampleSize": 0,
+          "hitRate": null,
+          "avgNextDayReturn": null,
+          "note": "云端首版样本不足，不展示胜率。"
+        },
+        "disclaimer": "云端规则报告仅用于行情复盘，不构成投资建议。"
+      }
+    },
     {
       "id": "2026-12-22",
       "date": "2026-12-22",
